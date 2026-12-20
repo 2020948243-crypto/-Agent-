@@ -1,0 +1,30 @@
+# ===== Python / 后端 =====
+agent-service/.venv/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# ===== 密钥与本地配置 =====
+.env
+agent-service/.env
+frontend/.env.local
+
+# ===== 原始条款 PDF（版权/体积原因不入库，自行准备）=====
+agent-service/data/raw/
+
+# ===== 运行日志 =====
+*.log
+agent-service/data/eval/*.log
+
+# ===== Node / 前端 =====
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# ===== IDE / OS =====
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3708 @@
+{
+  "meta": {
+    "dataset": "D:\\PYdevelop\\python_agent_project\\code\\hm-insurance\\agent-service\\data\\eval\\qa_seed.jsonl",
+    "k": 5,
+    "fetch_k": 10,
+    "configs": [
+      "dense_only",
+      "hybrid_rrf",
+      "hybrid_rerank"
+    ],
+    "generated_at": "2026-12-20 16:51:58",
+    "rescored_at": "2026-12-20 17:00:00",
+    "rescore_note": "修正期望小节匹配：h5/h6 子条款标题在父块正文中，也计为命中"
+  },
+  "summary": [
+    {
+      "config": "dense_only",
+      "recall@5": 0.9286,
+      "hit_rate": 0.9796,
+      "mrr": 0.9354,
+      "leak_rate": 0.0,
+      "latency_p50_ms": 29.2,
+      "latency_p95_ms": 87.3,
+      "n_total": 59,
+      "n_answerable": 49,
+      "by_type": {
+        "cross_clause": {
+          "count": 9,
+          "recall": 0.6111,
+          "hit_rate": 0.8889,
+          "mrr": 0.8333
+        },
+        "single_clause": {
+          "count": 40,
+          "recall": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.9583
+        }
+      }
+    },
+    {
+      "config": "hybrid_rrf",
+      "recall@5": 0.9694,
+      "hit_rate": 1.0,
+      "mrr": 0.915,
+      "leak_rate": 0.0,
+      "latency_p50_ms": 34.1,
+      "latency_p95_ms": 53.6,
+      "n_total": 59,
+      "n_answerable": 49,
+      "by_type": {
+        "cross_clause": {
+          "count": 9,
+          "recall": 0.8333,
+          "hit_rate": 1.0,
+          "mrr": 0.8611
+        },
+        "single_clause": {
+          "count": 40,
+          "recall": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 0.9271
+        }
+      }
+    },
+    {
+      "config": "hybrid_rerank",
+      "recall@5": 0.9898,
+      "hit_rate": 1.0,
+      "mrr": 1.0,
+      "leak_rate": 0.0,
+      "latency_p50_ms": 482.2,
+      "latency_p95_ms": 950.1,
+      "n_total": 59,
+      "n_answerable": 49,
+      "by_type": {
+        "cross_clause": {
+          "count": 9,
+          "recall": 0.9444,
+          "hit_rate": 1.0,
+          "mrr": 1.0
+        },
+        "single_clause": {
+          "count": 40,
+          "recall": 1.0,
+          "hit_rate": 1.0,
+          "mrr": 1.0
+        }
+      }
+    }
+  ],
+  "details": {
+    "dense_only": [
+      {
+        "id": "Q001",
+        "type": "single_clause",
+        "question": "签收合同后多少天内可以无损失退保？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": true,
+        "latency_ms": 105.0,
+        "returned_parent_ids": [
+          "e8e9da97-fe0f-443d-a658-81f86971a94c",
+          "dd6dc0ad-eee3-4511-95ac-b279123bdd94",
+          "231c6ece-7a59-40f0-9dd0-455861cc8e27",
+          "df520a1c-9e17-4e9f-8f54-6febb3cdc07c",
+          "676ea7ae-ffe2-4b4b-b33a-df0540447c2f"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 0.5
+      },
+      {
+        "id": "Q002",
+        "type": "single_clause",
+        "question": "分期交保费到期没交，宽限期有多少天？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": true,
+        "latency_ms": 91.7,
+        "returned_parent_ids": [
+          "08b305e3-175c-4aab-aeec-979b30d35819",
+          "30dbd6bc-1acc-426a-a601-0a949206e746",
+          "77f9436a-2d3a-44cc-b71f-8c3d505c21ae",
+          "676ea7ae-ffe2-4b4b-b33a-df0540447c2f",
+          "2c9eb7a1-1080-4afc-bee2-9b99f73f285d"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q003",
+        "type": "single_clause",
+        "question": "身故或重灾意外身故理赔，多久内要通知公司？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": true,
+        "latency_ms": 87.3,
+        "returned_parent_ids": [
+          "df520a1c-9e17-4e9f-8f54-6febb3cdc07c",
+          "676ea7ae-ffe2-4b4b-b33a-df0540447c2f",
+          "f986ca5e-c233-4c87-920f-dbcec5952a7d",
+          "8d4d4e58-6818-46be-ad7b-b02071209f29",
+          "6309716d-c740-4223-a0d8-100969deb980"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q004",
+        "type": "single_clause",
+        "question": "保单贷款最高能贷到现金价值的多少？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": true,
+        "latency_ms": 81.4,
+        "returned_parent_ids": [
+          "6049d34b-0b17-4d15-b5c7-e6ce77577c39",
+          "00142254-1b3f-42eb-9694-c90e4c19401f",
+          "8782352e-20bb-4bcd-8118-6b3106de3c39",
+          "30dbd6bc-1acc-426a-a601-0a949206e746",
+          "4c412ca3-9805-490c-8812-5eb62d7cdd54"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q005",
+        "type": "cross_clause",
+        "question": "在保单生效后生病，我不如实告知会怎样，公司多久不能解除？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": true,
+        "latency_ms": 28.5,
+        "returned_parent_ids": [
+          "e8e9da97-fe0f-443d-a658-81f86971a94c",
+          "df520a1c-9e17-4e9f-8f54-6febb3cdc07c",
+          "cadb277c-b528-45a2-8bc7-fc623837ca42",
+          "08b305e3-175c-4aab-aeec-979b30d35819",
+          "5721c765-1b34-49f2-91c2-ba653263754d"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q006",
+        "type": "no_answer",
+        "question": "这款分红险去年实际的分红收益率是多少？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": false,
+        "latency_ms": 40.6,
+        "returned_parent_ids": [
+          "d70d9703-d12d-4963-8a4d-d6a09c09969a",
+          "00142254-1b3f-42eb-9694-c90e4c19401f",
+          "0d4a6e6d-8450-4523-8a28-7a0ced4504e4",
+          "e541468d-2046-4694-92e2-4d5bc86247cc",
+          "354111d6-64ff-4999-a5bd-3331f8136108"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q007",
+        "type": "single_clause",
+        "question": "这款保险对被保险学生的年龄有什么要求？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": true,
+        "latency_ms": 44.6,
+        "returned_parent_ids": [
+          "8ef7db15-f4e0-4304-95f4-05c79c667651",
+          "c52aa3c0-5f2c-4c38-8716-f78c9d852897",
+          "30eaa574-ac25-47d2-892d-9f6ea0b0a07f",
+          "dfb22e09-dea8-4a04-a9a6-6d7b73b23c54",
+          "d992a891-1f76-4ddd-8334-048b7b0afb8a"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q008",
+        "type": "single_clause",
+        "question": "如果选分期交费，交费延长期是多少天？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": true,
+        "latency_ms": 43.6,
+        "returned_parent_ids": [
+          "8d3aae95-f13a-4f1d-9f82-4c1e5e2e4ed8",
+          "68f4bd1d-91ae-463c-9c92-e186fd2c24a8",
+          "dfb22e09-dea8-4a04-a9a6-6d7b73b23c54",
+          "f09b150c-fc28-43b2-8723-b63798a4ea22"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q009",
+        "type": "single_clause",
+        "question": "意外伤残保险金申请需要提交哪些材料？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": true,
+        "latency_ms": 31.9,
+        "returned_parent_ids": [
+          "b45a9d77-9307-4d1e-89b5-b8dbb7f11c24",
+          "1bfa8101-5582-457c-bd5a-5ebe7849a48c",
+          "cf493c61-3350-42fa-99c4-752fdcb224dd",
+          "09b05d9d-4d23-4db8-893f-189cc964673f",
+          "155c329c-7a18-4a23-9fdd-849b6cac00c7"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q010",
+        "type": "single_clause",
+        "question": "被保险人因意外伤害身故，需要在多少天内发生身故？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": true,
+        "latency_ms": 27.6,
+        "returned_parent_ids": [
+          "4262b5b5-8ceb-4f84-b3a9-888c19b7e036",
+          "f09b150c-fc28-43b2-8723-b63798a4ea22",
+          "cf493c61-3350-42fa-99c4-752fdcb224dd",
+          "dfb22e09-dea8-4a04-a9a6-6d7b73b23c54"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q011",
+        "type": "cross_clause",
+        "question": "如果被保险人因意外伤害身故，已领取的伤残保险金会怎么处理？需要哪些证明材料？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": true,
+        "latency_ms": 30.5,
+        "returned_parent_ids": [
+          "b45a9d77-9307-4d1e-89b5-b8dbb7f11c24",
+          "cf493c61-3350-42fa-99c4-752fdcb224dd",
+          "1bfa8101-5582-457c-bd5a-5ebe7849a48c",
+          "09b05d9d-4d23-4db8-893f-189cc964673f",
+          "155c329c-7a18-4a23-9fdd-849b6cac00c7"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 0.5,
+        "hit": true,
+        "rr": 0.5
+      },
+      {
+        "id": "Q012",
+        "type": "no_answer",
+        "question": "这款学生意外险去年的理赔率是多少？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": false,
+        "latency_ms": 27.2,
+        "returned_parent_ids": [
+          "0bc45a31-3bc4-4fd0-ae60-7c45db6c4957",
+          "8e5b7f8f-c20b-479d-bd06-53dc7a57736e",
+          "dfb22e09-dea8-4a04-a9a6-6d7b73b23c54",
+          "b7f953a9-3176-491b-b6c2-9f964c5de558",
+          "c52aa3c0-5f2c-4c38-8716-f78c9d852897"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q013",
+        "type": "single_clause",
+        "question": "这款保险的犹豫期是多少天？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": true,
+        "latency_ms": 27.2,
+        "returned_parent_ids": [
+          "3d9025db-f12a-4084-9cdd-7fb5bbcd8934",
+          "39f61fe9-fb6b-4ad1-87ca-6ad4c648ab8d",
+          "3d1ff800-0ab5-4bf9-a61b-393e8a80f34e",
+          "8631cfa7-47c9-497c-aca1-05c098b0e6f3",
+          "0afd33da-bd19-4007-888f-d32546ef2cbe"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q014",
+        "type": "single_clause",
+        "question": "初次投保时被保险人的年龄范围是多少？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": true,
+        "latency_ms": 25.8,
+        "returned_parent_ids": [
+          "0afd33da-bd19-4007-888f-d32546ef2cbe",
+          "1f29bd03-e3c1-4303-8cf2-3a43bd3b6b61",
+          "862d8b59-2132-4f29-8b85-4234a0e9301e",
+          "f3e9f363-0b19-4a17-8219-2e04edb98e7e",
+          "8631cfa7-47c9-497c-aca1-05c098b0e6f3"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q015",
+        "type": "single_clause",
+        "question": "可选责任一般是哪一项，可以单独投保吗？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": true,
+        "latency_ms": 35.4,
+        "returned_parent_ids": [
+          "93ff854a-d44d-4cbf-bb54-d66d7b2cebe4",
+          "61b557e0-e457-4fe6-980f-eca1e14c047e",
+          "431e05a3-b673-4748-aed2-d1be997077a3"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q016",
+        "type": "single_clause",
+        "question": "重大疾病住院护工费用保险金的累计给付天数上限是多少？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": true,
+        "latency_ms": 29.6,
+        "returned_parent_ids": [
+          "1ee531f6-fd47-4c1d-ac1c-c443086de201",
+          "2eb229c3-c4f3-445d-83e2-7322d38980cf",
+          "39a87650-b36b-406a-bac5-3de6d9f3e0bf"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q017",
+        "type": "cross_clause",
+        "question": "如果异地转诊住院，交通和住宿费每天能赔多少？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": true,
+        "latency_ms": 27.4,
+        "returned_parent_ids": [
+          "39a87650-b36b-406a-bac5-3de6d9f3e0bf",
+          "17038f4a-ccb8-4eb0-a972-f756688bd51e"
+        ],
+        "returned_count": 2,
+        "leak_count": 0,
+        "recall": 0.5,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q018",
+        "type": "no_answer",
+        "question": "这款产品去年的理赔率是多少？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": false,
+        "latency_ms": 41.9,
+        "returned_parent_ids": [
+          "2217f49c-04c7-44d6-bf33-09d365ffbfd0",
+          "ffec7ea0-5ab3-4709-a7f9-d4312807b01a",
+          "6ccf9b12-6afa-4f61-87a6-f1b614b8f701",
+          "0afd33da-bd19-4007-888f-d32546ef2cbe",
+          "1f29bd03-e3c1-4303-8cf2-3a43bd3b6b61"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q019",
+        "type": "single_clause",
+        "question": "这款保险的等待期是多久？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": true,
+        "latency_ms": 30.2,
+        "returned_parent_ids": [
+          "3c06f89c-e3c6-444d-a2d8-f69022388f7f",
+          "d7f07a20-0864-4a03-915a-a666c391f954",
+          "ebc15454-bcf5-441d-a181-5319e593e190",
+          "800b7b4b-6f6c-4208-bc42-756bc4571a68"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q020",
+        "type": "single_clause",
+        "question": "中度疾病保险金按基本保险金额的多少给付？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": true,
+        "latency_ms": 41.0,
+        "returned_parent_ids": [
+          "ed9ee185-7215-4e2f-9529-af66f6a11102",
+          "34326bbe-cc56-4f20-86b6-a73f0436e60f"
+        ],
+        "returned_count": 2,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q021",
+        "type": "single_clause",
+        "question": "签收合同后多少天内可以无息退保？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": true,
+        "latency_ms": 26.8,
+        "returned_parent_ids": [
+          "c83b7521-7802-4579-a90f-002e5f55e748",
+          "04119526-52ec-42a8-a011-ef70b69f6039",
+          "65ad2b9e-8a05-4c08-bbf8-d4de46598f03",
+          "723fdd2c-ef24-4d13-b8b9-063347067d9e",
+          "56cd8f59-4a32-47b7-917d-88e1b7cd2a70"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q022",
+        "type": "single_clause",
+        "question": "未按时交续期保费的宽限期是多少天？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": true,
+        "latency_ms": 24.8,
+        "returned_parent_ids": [
+          "d7f07a20-0864-4a03-915a-a666c391f954",
+          "21fcc95b-4a87-45ad-89b1-a333a23bb3e8",
+          "3c06f89c-e3c6-444d-a2d8-f69022388f7f",
+          "d8580928-c997-4528-98dd-1e093b8f7156",
+          "ebc15454-bcf5-441d-a181-5319e593e190"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q023",
+        "type": "cross_clause",
+        "question": "如果同时在等待期后确诊轻度和中度疾病，每年最多能赔多少次？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": true,
+        "latency_ms": 31.9,
+        "returned_parent_ids": [
+          "3c06f89c-e3c6-444d-a2d8-f69022388f7f",
+          "34326bbe-cc56-4f20-86b6-a73f0436e60f"
+        ],
+        "returned_count": 2,
+        "leak_count": 0,
+        "recall": 0.0,
+        "hit": false,
+        "rr": 0.0
+      },
+      {
+        "id": "Q024",
+        "type": "no_answer",
+        "question": "这款产品去年理赔率是多少？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": false,
+        "latency_ms": 27.6,
+        "returned_parent_ids": [
+          "21fcc95b-4a87-45ad-89b1-a333a23bb3e8",
+          "cb1050fa-9ccb-4f12-a3b2-e1e4bba252f0",
+          "36d7cdb6-27d4-4755-a46d-3527434c1810",
+          "15dc069e-10cf-474f-860b-10c8208aa74a",
+          "b07c28df-894b-42da-b05e-c4b6536c00dd"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q025",
+        "type": "single_clause",
+        "question": "这款保险的犹豫期有多少天？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": true,
+        "latency_ms": 32.0,
+        "returned_parent_ids": [
+          "d5b54e8c-13f6-49e5-a3c8-234e943f61f8",
+          "7d0cbd5a-1e4f-4b90-903f-b3c930954765",
+          "95c84150-3f27-41a1-876f-01ae30343f1b",
+          "8bac5a63-1249-4cb3-8c16-dae488c18acc",
+          "27ff3daf-07be-475e-b51d-288ae2d4e6fd"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q026",
+        "type": "single_clause",
+        "question": "等待期有多长时间，期间确诊重疾怎么处理？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": true,
+        "latency_ms": 31.2,
+        "returned_parent_ids": [
+          "7d0cbd5a-1e4f-4b90-903f-b3c930954765",
+          "27ff3daf-07be-475e-b51d-288ae2d4e6fd",
+          "bb4bd769-2068-46d0-b94b-8717225d29bc",
+          "95c84150-3f27-41a1-876f-01ae30343f1b",
+          "d5b54e8c-13f6-49e5-a3c8-234e943f61f8"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q027",
+        "type": "single_clause",
+        "question": "意外导致首次重大疾病能赔基本保额的多少比例？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": true,
+        "latency_ms": 28.4,
+        "returned_parent_ids": [
+          "eff1a733-c005-4324-a84b-af4c0145b0da",
+          "43b3d3fa-91da-41df-bc21-7074c3fae4f3"
+        ],
+        "returned_count": 2,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q028",
+        "type": "single_clause",
+        "question": "分期交费的话宽限期是多少天，期间出险怎么赔？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": true,
+        "latency_ms": 27.3,
+        "returned_parent_ids": [
+          "95c84150-3f27-41a1-876f-01ae30343f1b",
+          "4e0a8ada-4234-4577-9971-165d715f7c5b",
+          "7d0cbd5a-1e4f-4b90-903f-b3c930954765",
+          "bb4bd769-2068-46d0-b94b-8717225d29bc",
+          "8bac5a63-1249-4cb3-8c16-dae488c18acc"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q029",
+        "type": "cross_clause",
+        "question": "等待期内确诊中度疾病后，对疾病豁免保险费有什么影响？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": true,
+        "latency_ms": 28.4,
+        "returned_parent_ids": [
+          "7d0cbd5a-1e4f-4b90-903f-b3c930954765",
+          "eff1a733-c005-4324-a84b-af4c0145b0da",
+          "95c84150-3f27-41a1-876f-01ae30343f1b",
+          "c80e1077-9aee-4052-b64c-a013e0cd9af3"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q030",
+        "type": "no_answer",
+        "question": "这款产品去年的实际理赔率是多少？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": false,
+        "latency_ms": 25.5,
+        "returned_parent_ids": [
+          "ae7a4620-e8b5-46bd-b13f-3a0117bb77c4",
+          "a41d745e-3db3-4015-a7ea-393337310ef2",
+          "f055b83e-e5e0-4119-82c6-79660613e05f",
+          "18f1c004-e796-465c-a833-d72006bcdf89",
+          "54935bdd-2bd3-4654-9ca0-cf95248e324d"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q031",
+        "type": "single_clause",
+        "question": "自签收合同后我有多长时间可以无息退保？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": true,
+        "latency_ms": 30.0,
+        "returned_parent_ids": [
+          "e28b287d-a0ca-411d-91e1-fd8fd7e6ed3a",
+          "410ac22b-cddc-4e5d-8d0a-f1172138b1be",
+          "e83ba1ff-38d2-453d-b1bc-a2bc11191996",
+          "a6668b01-7824-492d-9f98-455c4cef1da2",
+          "95cd94bf-dc03-42bc-b749-cd5dc90c5ba1"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q032",
+        "type": "single_clause",
+        "question": "这份保单的保证续保期间是多少年？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": true,
+        "latency_ms": 24.2,
+        "returned_parent_ids": [
+          "fe6c74cd-46dd-4b96-9595-a5037ad93c20",
+          "10913271-c788-4d4f-bd27-1807616b3c2c",
+          "d4fa89ee-44b7-4cc1-8e52-7aa8a9d398b2",
+          "7124eff6-2f4c-4869-a8a8-226fb192c76f"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q033",
+        "type": "single_clause",
+        "question": "如果等待期内确诊重大疾病会怎么处理？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": true,
+        "latency_ms": 28.2,
+        "returned_parent_ids": [
+          "410ac22b-cddc-4e5d-8d0a-f1172138b1be",
+          "e34bc6db-ca09-462c-ab88-8dea77e9e2b9",
+          "7706becf-a360-4438-b31e-6a79f12b94d3",
+          "2030c472-dd89-4e07-8b7b-91555e55ee55",
+          "f6ee608f-5fed-44e7-8761-b8a914d14cea"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q034",
+        "type": "single_clause",
+        "question": "我没用医保结算的话，一般住院医疗赔付比例是多少？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": true,
+        "latency_ms": 28.2,
+        "returned_parent_ids": [
+          "968c9e78-dcd0-4704-8531-c437a90d7b28",
+          "39e756fd-d00e-4282-acb7-e68af7a43683",
+          "af5e211b-4983-47a4-9f35-de0a4afb6d7d"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q035",
+        "type": "cross_clause",
+        "question": "投保时选了1万元免赔额，连续几年没理赔的话免赔额最多能降多少？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": true,
+        "latency_ms": 30.0,
+        "returned_parent_ids": [
+          "af5e211b-4983-47a4-9f35-de0a4afb6d7d"
+        ],
+        "returned_count": 1,
+        "leak_count": 0,
+        "recall": 0.5,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q036",
+        "type": "no_answer",
+        "question": "这款产品去年的实际理赔率是多少？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": false,
+        "latency_ms": 30.6,
+        "returned_parent_ids": [
+          "e67ae3cc-cf25-4ad6-becb-312c08791c87",
+          "968c9e78-dcd0-4704-8531-c437a90d7b28",
+          "09c268b4-44e2-4e15-b4e0-ee8b3734b13c",
+          "af5e211b-4983-47a4-9f35-de0a4afb6d7d"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q037",
+        "type": "single_clause",
+        "question": "犹豫期内解除合同需要提供哪些材料？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": true,
+        "latency_ms": 30.3,
+        "returned_parent_ids": [
+          "f0694a76-d524-4740-b870-860f5bd491db",
+          "1abae18a-875b-4089-ad64-a0bc45c2deb5",
+          "23835231-4369-43b1-b40f-8c448ab76e7c",
+          "c4069e37-0fc9-4cfe-b504-743c02e0a708",
+          "effa1f7f-d7b4-444e-813f-393200c39538"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 0.3333333333333333
+      },
+      {
+        "id": "Q038",
+        "type": "single_clause",
+        "question": "这款产品的等待期是多久？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": true,
+        "latency_ms": 29.4,
+        "returned_parent_ids": [
+          "38d3c48b-f8c8-4bdb-aa80-1dd1420e0912",
+          "23835231-4369-43b1-b40f-8c448ab76e7c",
+          "0b41102b-4a73-4a99-931b-4af4d64f34e1",
+          "273ca607-f58f-46fa-9308-425e0c7796fd"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q039",
+        "type": "single_clause",
+        "question": "轻度疾病保险金最多能给付几次？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": true,
+        "latency_ms": 29.7,
+        "returned_parent_ids": [
+          "7730534f-7f20-444c-8815-d6c4641b1ff9",
+          "0f0000e9-c5aa-4b7b-841b-60d6cb2f0d49",
+          "475038d8-60b5-42e2-9156-de898d76634f"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q040",
+        "type": "single_clause",
+        "question": "宽限期内发生保险事故，公司怎么处理？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": true,
+        "latency_ms": 30.4,
+        "returned_parent_ids": [
+          "273ca607-f58f-46fa-9308-425e0c7796fd",
+          "4189c451-9199-4234-b124-48398f90d737",
+          "8c9dc29b-1a88-4361-8145-06d5188df136",
+          "4652ba6d-11ed-450d-b0fc-19b495b3e695",
+          "1abae18a-875b-4089-ad64-a0bc45c2deb5"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q041",
+        "type": "cross_clause",
+        "question": "投保这份合同后，重疾和轻症分别能赔多少次？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": true,
+        "latency_ms": 29.5,
+        "returned_parent_ids": [
+          "7730534f-7f20-444c-8815-d6c4641b1ff9",
+          "f0d7945b-8fa4-4d80-821b-598f97e0bcd6",
+          "fe9dbfda-2553-4b9a-ab40-477f328cd926",
+          "0f0000e9-c5aa-4b7b-841b-60d6cb2f0d49"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 0.5,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q042",
+        "type": "no_answer",
+        "question": "这款产品去年的实际理赔率是多少？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": false,
+        "latency_ms": 25.6,
+        "returned_parent_ids": [
+          "119c417f-b470-4edf-8416-e3ae1da4399c",
+          "8c9dc29b-1a88-4361-8145-06d5188df136",
+          "fa5f0641-c081-4932-b180-8cdaa95d68ec",
+          "5f7eb323-c5e8-454e-be0f-ba3c36a79ec2",
+          "c43f1b58-1663-46e7-8b4d-0db584c41091"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q043",
+        "type": "single_clause",
+        "question": "投保人要求解除合同后，保险公司多久退还现金价值？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": true,
+        "latency_ms": 25.6,
+        "returned_parent_ids": [
+          "6b464ca8-e0c7-4e79-b29f-0f57c50c6408",
+          "54874027-e065-417e-af4f-8361431599fd",
+          "21602479-4f42-462b-a860-91609c0f905a",
+          "3d540a25-3e8f-4a90-863b-0bcb95263d50",
+          "4a7bbdd8-3dbb-4fb0-a215-9c072be36a75"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 0.5
+      },
+      {
+        "id": "Q044",
+        "type": "single_clause",
+        "question": "被保险人发生职业变更后，多少天内要书面通知保险公司？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": true,
+        "latency_ms": 28.9,
+        "returned_parent_ids": [
+          "70ecb855-1195-47fb-8a51-cb5e0f659c47",
+          "5773cf91-e454-430d-a41d-3441f6c80e0b",
+          "eaf7e15a-b7b5-41ec-a661-e1c2cfa979df",
+          "21602479-4f42-462b-a860-91609c0f905a",
+          "54874027-e065-417e-af4f-8361431599fd"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q045",
+        "type": "single_clause",
+        "question": "身故保险金受益人没有指定份额时，各受益人怎么分？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": true,
+        "latency_ms": 39.0,
+        "returned_parent_ids": [
+          "a7409bc0-5542-47f1-9071-866936d32ddd",
+          "82e53df1-a1fb-4bb1-88b2-b77e391a9006",
+          "cc0c6d77-10c7-43df-bb77-8a2fb82235db",
+          "df729519-5a20-43fa-b966-ac645a1911c5",
+          "3d540a25-3e8f-4a90-863b-0bcb95263d50"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q046",
+        "type": "single_clause",
+        "question": "意外伤害导致第一级伤残，保险金给付比例是多少？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": true,
+        "latency_ms": 29.8,
+        "returned_parent_ids": [
+          "28854474-2907-4f0e-bb83-b208dc81a01b",
+          "82e53df1-a1fb-4bb1-88b2-b77e391a9006",
+          "374df990-ec7b-4ebb-b184-49f7e8109706",
+          "6b464ca8-e0c7-4e79-b29f-0f57c50c6408"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q047",
+        "type": "cross_clause",
+        "question": "被保险人职业变更为拒保职业后，合同如何处理且此前职业变更要不要通知？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": true,
+        "latency_ms": 28.9,
+        "returned_parent_ids": [
+          "70ecb855-1195-47fb-8a51-cb5e0f659c47",
+          "eaf7e15a-b7b5-41ec-a661-e1c2cfa979df",
+          "54874027-e065-417e-af4f-8361431599fd",
+          "fd29a091-6e45-4121-bc5a-af9342e80457",
+          "5773cf91-e454-430d-a41d-3441f6c80e0b"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q048",
+        "type": "no_answer",
+        "question": "这款意外险去年的理赔率是多少？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": false,
+        "latency_ms": 25.6,
+        "returned_parent_ids": [
+          "28854474-2907-4f0e-bb83-b208dc81a01b",
+          "07ac4ec7-b8f5-457f-af4b-26c5ad361325",
+          "6b464ca8-e0c7-4e79-b29f-0f57c50c6408",
+          "9682bcf1-b892-4d59-a61c-e123d226fe2a",
+          "70ecb855-1195-47fb-8a51-cb5e0f659c47"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q049",
+        "type": "single_clause",
+        "question": "签收合同后犹豫期是多少天，退保要扣多少钱？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": true,
+        "latency_ms": 24.5,
+        "returned_parent_ids": [
+          "479240a6-7c5d-4fb8-8025-78ac39ba7df4",
+          "219e4bd9-baf6-4bc3-9976-104368c5ec33",
+          "220847ef-85b3-4cb1-81c5-ac7c5fd62dde",
+          "5fe7712f-3215-4f64-82ad-61958a9235e2",
+          "089614df-7226-4833-a50b-45c2a6b94faa"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q050",
+        "type": "single_clause",
+        "question": "有效保险金额每年按什么额度增加？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": true,
+        "latency_ms": 29.1,
+        "returned_parent_ids": [
+          "21d69098-fe68-49a5-9bf0-ce86c76d8fe4",
+          "ba05081f-2f2d-4480-bda1-940d0f94cd57",
+          "bb0ccfeb-9073-4e5e-8749-fc6156b0058e",
+          "a3f94251-3b0b-4aca-8cdf-b3488c722d6d",
+          "918f8904-0cd7-45d0-9ed3-fba735130918"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q051",
+        "type": "single_clause",
+        "question": "分期交费到期没交，宽限期是多久？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": true,
+        "latency_ms": 27.6,
+        "returned_parent_ids": [
+          "338619c6-93e7-46f7-ae7e-750fa2d0bf13",
+          "410eca8b-c3cb-4074-bb8c-f42244951b42",
+          "bb0ccfeb-9073-4e5e-8749-fc6156b0058e",
+          "c99d3574-5b92-4dce-9e7e-c24773fad3fa",
+          "a3f94251-3b0b-4aca-8cdf-b3488c722d6d"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q052",
+        "type": "single_clause",
+        "question": "保单贷款最多能贷现金价值的多少，期限多长？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": true,
+        "latency_ms": 26.3,
+        "returned_parent_ids": [
+          "4e6b4949-bf1f-4827-a570-531f212eead6",
+          "40cbbf66-d69c-4f02-a440-25bcbaad0d56",
+          "1a1710e2-6bd4-4ac4-9391-b6f56ba731e6",
+          "410eca8b-c3cb-4074-bb8c-f42244951b42",
+          "54e6e867-1cd1-4ec3-82bd-5d2ade0ce7cc"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q053",
+        "type": "cross_clause",
+        "question": "分红怎么领取？选了购买交清保额后身故怎么赔？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": true,
+        "latency_ms": 28.7,
+        "returned_parent_ids": [
+          "f4ebfdc7-b4b8-4888-849e-91ec3f3b010c",
+          "c2adaf81-8230-4b09-b896-c4f651f0b497",
+          "a3f94251-3b0b-4aca-8cdf-b3488c722d6d"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 0.5,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q054",
+        "type": "no_answer",
+        "question": "这款产品去年的实际分红收益率是多少？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": false,
+        "latency_ms": 29.2,
+        "returned_parent_ids": [
+          "cfd61dcb-6544-495d-bddf-fec68d4b275c",
+          "40cbbf66-d69c-4f02-a440-25bcbaad0d56",
+          "a3f94251-3b0b-4aca-8cdf-b3488c722d6d",
+          "3ae81c7b-5757-47ab-90b6-d702ba96fb7b",
+          "5bb39bb2-5792-407d-819a-6e797f7df326"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q055",
+        "type": "single_clause",
+        "question": "这款产品的犹豫期是几天？退保会扣多少费用？",
+        "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+        "product_id": 9,
+        "answerable": true,
+        "latency_ms": 32.4,
+        "returned_parent_ids": [
+          "dac7d409-7860-4c3d-8827-32f68ca1c40d",
+          "c9ec4ae3-c2ae-491a-b77e-b7dd3f4bed20",
+          "7a51a9e9-8d77-463d-9cb1-45046c13faa3",
+          "b532a400-8536-49ac-83c4-08aeebaeb83c",
+          "4a382a9a-bf17-45de-a325-1842675043e1"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q056",
+        "type": "single_clause",
+        "question": "被保险人投保年龄范围是多少？出生多少天才可以投保？",
+        "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+        "product_id": 9,
+        "answerable": true,
+        "latency_ms": 29.0,
+        "returned_parent_ids": [
+          "b6073ec1-d1b0-4e52-a711-c90dfd3a4847",
+          "0e5be955-c652-44a0-ae47-d3e48ac0ea62",
+          "e4af8b46-5f20-4285-846a-5fe1216cfdbf",
+          "fb188997-d772-4f01-8468-72ab5555f28a",
+          "3a3b33b8-246d-4e02-99ca-780623c270e9"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q057",
+        "type": "single_clause",
+        "question": "分期交费到期没交保费，宽限期是多少天？期间出险赔不赔？",
+        "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+        "product_id": 9,
+        "answerable": true,
+        "latency_ms": 29.0,
+        "returned_parent_ids": [
+          "c9ec4ae3-c2ae-491a-b77e-b7dd3f4bed20",
+          "7189e6e3-c604-44bc-aa1f-7a897230ad02",
+          "dac7d409-7860-4c3d-8827-32f68ca1c40d",
+          "5148a680-736d-4e46-aaaf-a0b84876f636",
+          "c2e0db72-92f4-470a-9b7b-2f6eb4a031ec"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q058",
+        "type": "single_clause",
+        "question": "申请保单贷款，贷款金额最高能到现金价值的多少？期限多长？",
+        "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+        "product_id": 9,
+        "answerable": true,
+        "latency_ms": 27.6,
+        "returned_parent_ids": [
+          "7a51a9e9-8d77-463d-9cb1-45046c13faa3",
+          "5fe5bc21-b5f6-483b-a439-59e3fc2e3593",
+          "b2daf5f0-66dd-433b-9691-ab6b5e5438ff",
+          "b532a400-8536-49ac-83c4-08aeebaeb83c",
+          "3a3b33b8-246d-4e02-99ca-780623c270e9"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q059",
+        "type": "no_answer",
+        "question": "这款产品近三年的实际分红收益率大概是多少？",
+        "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+        "product_id": 9,
+        "answerable": false,
+        "latency_ms": 29.5,
+        "returned_parent_ids": [
+          "5fe5bc21-b5f6-483b-a439-59e3fc2e3593",
+          "b2daf5f0-66dd-433b-9691-ab6b5e5438ff",
+          "ae51be25-ef76-4b39-8f87-8debd78ad012",
+          "b32e6cbb-b54b-415d-886f-ad8133ed7729",
+          "5148a680-736d-4e46-aaaf-a0b84876f636"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      }
+    ],
+    "hybrid_rrf": [
+      {
+        "id": "Q001",
+        "type": "single_clause",
+        "question": "签收合同后多少天内可以无损失退保？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": true,
+        "latency_ms": 30.6,
+        "returned_parent_ids": [
+          "dd6dc0ad-eee3-4511-95ac-b279123bdd94",
+          "676ea7ae-ffe2-4b4b-b33a-df0540447c2f",
+          "df520a1c-9e17-4e9f-8f54-6febb3cdc07c",
+          "6049d34b-0b17-4d15-b5c7-e6ce77577c39",
+          "e8e9da97-fe0f-443d-a658-81f86971a94c"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q002",
+        "type": "single_clause",
+        "question": "分期交保费到期没交，宽限期有多少天？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": true,
+        "latency_ms": 36.5,
+        "returned_parent_ids": [
+          "08b305e3-175c-4aab-aeec-979b30d35819",
+          "77f9436a-2d3a-44cc-b71f-8c3d505c21ae",
+          "30dbd6bc-1acc-426a-a601-0a949206e746",
+          "2c9eb7a1-1080-4afc-bee2-9b99f73f285d",
+          "dd6dc0ad-eee3-4511-95ac-b279123bdd94"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q003",
+        "type": "single_clause",
+        "question": "身故或重灾意外身故理赔，多久内要通知公司？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": true,
+        "latency_ms": 34.6,
+        "returned_parent_ids": [
+          "f986ca5e-c233-4c87-920f-dbcec5952a7d",
+          "d1f04304-0faf-4b23-9017-1071c7dec2eb",
+          "71acc2de-298e-4e34-9309-263c5c882b71",
+          "df520a1c-9e17-4e9f-8f54-6febb3cdc07c",
+          "4c412ca3-9805-490c-8812-5eb62d7cdd54"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 0.25
+      },
+      {
+        "id": "Q004",
+        "type": "single_clause",
+        "question": "保单贷款最高能贷到现金价值的多少？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": true,
+        "latency_ms": 34.6,
+        "returned_parent_ids": [
+          "6049d34b-0b17-4d15-b5c7-e6ce77577c39",
+          "00142254-1b3f-42eb-9694-c90e4c19401f",
+          "30dbd6bc-1acc-426a-a601-0a949206e746",
+          "e541468d-2046-4694-92e2-4d5bc86247cc",
+          "8782352e-20bb-4bcd-8118-6b3106de3c39"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q005",
+        "type": "cross_clause",
+        "question": "在保单生效后生病，我不如实告知会怎样，公司多久不能解除？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": true,
+        "latency_ms": 42.8,
+        "returned_parent_ids": [
+          "e8e9da97-fe0f-443d-a658-81f86971a94c",
+          "cadb277c-b528-45a2-8bc7-fc623837ca42",
+          "5721c765-1b34-49f2-91c2-ba653263754d",
+          "5f415123-ed57-4196-bb81-165f4fba5a4c",
+          "231c6ece-7a59-40f0-9dd0-455861cc8e27"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q006",
+        "type": "no_answer",
+        "question": "这款分红险去年实际的分红收益率是多少？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": false,
+        "latency_ms": 46.9,
+        "returned_parent_ids": [
+          "d70d9703-d12d-4963-8a4d-d6a09c09969a",
+          "00142254-1b3f-42eb-9694-c90e4c19401f",
+          "e541468d-2046-4694-92e2-4d5bc86247cc",
+          "6866b434-68c1-44cb-9f6d-b2cf5e100d77",
+          "aa34923b-7644-4c03-b0d8-9acbde910d4c"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q007",
+        "type": "single_clause",
+        "question": "这款保险对被保险学生的年龄有什么要求？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": true,
+        "latency_ms": 42.1,
+        "returned_parent_ids": [
+          "c52aa3c0-5f2c-4c38-8716-f78c9d852897",
+          "d992a891-1f76-4ddd-8334-048b7b0afb8a",
+          "30eaa574-ac25-47d2-892d-9f6ea0b0a07f",
+          "dfb22e09-dea8-4a04-a9a6-6d7b73b23c54",
+          "b7f953a9-3176-491b-b6c2-9f964c5de558"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 0.3333333333333333
+      },
+      {
+        "id": "Q008",
+        "type": "single_clause",
+        "question": "如果选分期交费，交费延长期是多少天？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": true,
+        "latency_ms": 47.9,
+        "returned_parent_ids": [
+          "8d3aae95-f13a-4f1d-9f82-4c1e5e2e4ed8",
+          "68f4bd1d-91ae-463c-9c92-e186fd2c24a8",
+          "dfb22e09-dea8-4a04-a9a6-6d7b73b23c54",
+          "b459a16c-f9cd-48d7-9cdc-b6a5ca5274b0",
+          "f09b150c-fc28-43b2-8723-b63798a4ea22"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q009",
+        "type": "single_clause",
+        "question": "意外伤残保险金申请需要提交哪些材料？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": true,
+        "latency_ms": 26.8,
+        "returned_parent_ids": [
+          "1bfa8101-5582-457c-bd5a-5ebe7849a48c",
+          "b45a9d77-9307-4d1e-89b5-b8dbb7f11c24",
+          "09b05d9d-4d23-4db8-893f-189cc964673f",
+          "cf493c61-3350-42fa-99c4-752fdcb224dd",
+          "f1db21c5-ca54-4bed-a2cd-4c5751233a8c"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 0.5
+      },
+      {
+        "id": "Q010",
+        "type": "single_clause",
+        "question": "被保险人因意外伤害身故，需要在多少天内发生身故？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": true,
+        "latency_ms": 66.5,
+        "returned_parent_ids": [
+          "4262b5b5-8ceb-4f84-b3a9-888c19b7e036",
+          "b7f953a9-3176-491b-b6c2-9f964c5de558",
+          "cf493c61-3350-42fa-99c4-752fdcb224dd",
+          "09b05d9d-4d23-4db8-893f-189cc964673f",
+          "8d3aae95-f13a-4f1d-9f82-4c1e5e2e4ed8"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q011",
+        "type": "cross_clause",
+        "question": "如果被保险人因意外伤害身故，已领取的伤残保险金会怎么处理？需要哪些证明材料？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": true,
+        "latency_ms": 60.1,
+        "returned_parent_ids": [
+          "b45a9d77-9307-4d1e-89b5-b8dbb7f11c24",
+          "09b05d9d-4d23-4db8-893f-189cc964673f",
+          "1bfa8101-5582-457c-bd5a-5ebe7849a48c",
+          "4262b5b5-8ceb-4f84-b3a9-888c19b7e036",
+          "cf493c61-3350-42fa-99c4-752fdcb224dd"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 0.25
+      },
+      {
+        "id": "Q012",
+        "type": "no_answer",
+        "question": "这款学生意外险去年的理赔率是多少？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": false,
+        "latency_ms": 42.8,
+        "returned_parent_ids": [
+          "0bc45a31-3bc4-4fd0-ae60-7c45db6c4957",
+          "1a3a2bc7-022e-4b44-84c4-d62078e3b967",
+          "dfb22e09-dea8-4a04-a9a6-6d7b73b23c54",
+          "8ef7db15-f4e0-4304-95f4-05c79c667651",
+          "b7f953a9-3176-491b-b6c2-9f964c5de558"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q013",
+        "type": "single_clause",
+        "question": "这款保险的犹豫期是多少天？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": true,
+        "latency_ms": 33.8,
+        "returned_parent_ids": [
+          "3d9025db-f12a-4084-9cdd-7fb5bbcd8934",
+          "3d1ff800-0ab5-4bf9-a61b-393e8a80f34e",
+          "8631cfa7-47c9-497c-aca1-05c098b0e6f3",
+          "61b557e0-e457-4fe6-980f-eca1e14c047e",
+          "39f61fe9-fb6b-4ad1-87ca-6ad4c648ab8d"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q014",
+        "type": "single_clause",
+        "question": "初次投保时被保险人的年龄范围是多少？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": true,
+        "latency_ms": 31.0,
+        "returned_parent_ids": [
+          "0afd33da-bd19-4007-888f-d32546ef2cbe",
+          "1f29bd03-e3c1-4303-8cf2-3a43bd3b6b61",
+          "2217f49c-04c7-44d6-bf33-09d365ffbfd0",
+          "862d8b59-2132-4f29-8b85-4234a0e9301e"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q015",
+        "type": "single_clause",
+        "question": "可选责任一般是哪一项，可以单独投保吗？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": true,
+        "latency_ms": 32.6,
+        "returned_parent_ids": [
+          "93ff854a-d44d-4cbf-bb54-d66d7b2cebe4",
+          "431e05a3-b673-4748-aed2-d1be997077a3",
+          "ffec7ea0-5ab3-4709-a7f9-d4312807b01a",
+          "61b557e0-e457-4fe6-980f-eca1e14c047e"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q016",
+        "type": "single_clause",
+        "question": "重大疾病住院护工费用保险金的累计给付天数上限是多少？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": true,
+        "latency_ms": 32.8,
+        "returned_parent_ids": [
+          "1ee531f6-fd47-4c1d-ac1c-c443086de201",
+          "39a87650-b36b-406a-bac5-3de6d9f3e0bf",
+          "b8e7903a-b888-45c6-9977-7d93ce0ab786",
+          "2eb229c3-c4f3-445d-83e2-7322d38980cf"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q017",
+        "type": "cross_clause",
+        "question": "如果异地转诊住院，交通和住宿费每天能赔多少？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": true,
+        "latency_ms": 29.0,
+        "returned_parent_ids": [
+          "39a87650-b36b-406a-bac5-3de6d9f3e0bf",
+          "24af35d7-c04c-4a65-85b6-38a7789875a5",
+          "17038f4a-ccb8-4eb0-a972-f756688bd51e"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 0.5,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q018",
+        "type": "no_answer",
+        "question": "这款产品去年的理赔率是多少？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": false,
+        "latency_ms": 30.0,
+        "returned_parent_ids": [
+          "0afd33da-bd19-4007-888f-d32546ef2cbe",
+          "39f61fe9-fb6b-4ad1-87ca-6ad4c648ab8d",
+          "318d1e32-7dc9-4a97-8d03-8b345a38da13",
+          "1f29bd03-e3c1-4303-8cf2-3a43bd3b6b61",
+          "61b557e0-e457-4fe6-980f-eca1e14c047e"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q019",
+        "type": "single_clause",
+        "question": "这款保险的等待期是多久？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": true,
+        "latency_ms": 27.8,
+        "returned_parent_ids": [
+          "3c06f89c-e3c6-444d-a2d8-f69022388f7f",
+          "d7f07a20-0864-4a03-915a-a666c391f954",
+          "ed9ee185-7215-4e2f-9529-af66f6a11102"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q020",
+        "type": "single_clause",
+        "question": "中度疾病保险金按基本保险金额的多少给付？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": true,
+        "latency_ms": 30.9,
+        "returned_parent_ids": [
+          "34326bbe-cc56-4f20-86b6-a73f0436e60f",
+          "ed9ee185-7215-4e2f-9529-af66f6a11102"
+        ],
+        "returned_count": 2,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 0.5
+      },
+      {
+        "id": "Q021",
+        "type": "single_clause",
+        "question": "签收合同后多少天内可以无息退保？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": true,
+        "latency_ms": 35.5,
+        "returned_parent_ids": [
+          "c83b7521-7802-4579-a90f-002e5f55e748",
+          "65ad2b9e-8a05-4c08-bbf8-d4de46598f03",
+          "04119526-52ec-42a8-a011-ef70b69f6039",
+          "56cd8f59-4a32-47b7-917d-88e1b7cd2a70",
+          "3c06f89c-e3c6-444d-a2d8-f69022388f7f"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q022",
+        "type": "single_clause",
+        "question": "未按时交续期保费的宽限期是多少天？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": true,
+        "latency_ms": 30.7,
+        "returned_parent_ids": [
+          "d7f07a20-0864-4a03-915a-a666c391f954",
+          "21fcc95b-4a87-45ad-89b1-a333a23bb3e8",
+          "15dc069e-10cf-474f-860b-10c8208aa74a",
+          "3c06f89c-e3c6-444d-a2d8-f69022388f7f",
+          "36d7cdb6-27d4-4755-a46d-3527434c1810"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q023",
+        "type": "cross_clause",
+        "question": "如果同时在等待期后确诊轻度和中度疾病，每年最多能赔多少次？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": true,
+        "latency_ms": 30.1,
+        "returned_parent_ids": [
+          "3c06f89c-e3c6-444d-a2d8-f69022388f7f",
+          "ed9ee185-7215-4e2f-9529-af66f6a11102"
+        ],
+        "returned_count": 2,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 0.5
+      },
+      {
+        "id": "Q024",
+        "type": "no_answer",
+        "question": "这款产品去年理赔率是多少？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": false,
+        "latency_ms": 28.8,
+        "returned_parent_ids": [
+          "15dc069e-10cf-474f-860b-10c8208aa74a",
+          "36d7cdb6-27d4-4755-a46d-3527434c1810",
+          "21fcc95b-4a87-45ad-89b1-a333a23bb3e8",
+          "b07c28df-894b-42da-b05e-c4b6536c00dd",
+          "65ad2b9e-8a05-4c08-bbf8-d4de46598f03"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q025",
+        "type": "single_clause",
+        "question": "这款保险的犹豫期有多少天？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": true,
+        "latency_ms": 30.3,
+        "returned_parent_ids": [
+          "d5b54e8c-13f6-49e5-a3c8-234e943f61f8",
+          "7d0cbd5a-1e4f-4b90-903f-b3c930954765",
+          "da3e5e2e-08de-402d-8965-cd8fd2e37323",
+          "27ff3daf-07be-475e-b51d-288ae2d4e6fd",
+          "a1f1f651-ee44-4eeb-beae-eb273c820e38"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q026",
+        "type": "single_clause",
+        "question": "等待期有多长时间，期间确诊重疾怎么处理？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": true,
+        "latency_ms": 36.6,
+        "returned_parent_ids": [
+          "7d0cbd5a-1e4f-4b90-903f-b3c930954765",
+          "eff1a733-c005-4324-a84b-af4c0145b0da",
+          "27ff3daf-07be-475e-b51d-288ae2d4e6fd",
+          "43b3d3fa-91da-41df-bc21-7074c3fae4f3",
+          "bb4bd769-2068-46d0-b94b-8717225d29bc"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q027",
+        "type": "single_clause",
+        "question": "意外导致首次重大疾病能赔基本保额的多少比例？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": true,
+        "latency_ms": 34.9,
+        "returned_parent_ids": [
+          "eff1a733-c005-4324-a84b-af4c0145b0da",
+          "43b3d3fa-91da-41df-bc21-7074c3fae4f3"
+        ],
+        "returned_count": 2,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q028",
+        "type": "single_clause",
+        "question": "分期交费的话宽限期是多少天，期间出险怎么赔？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": true,
+        "latency_ms": 31.0,
+        "returned_parent_ids": [
+          "95c84150-3f27-41a1-876f-01ae30343f1b",
+          "4e0a8ada-4234-4577-9971-165d715f7c5b",
+          "8bac5a63-1249-4cb3-8c16-dae488c18acc",
+          "a1f1f651-ee44-4eeb-beae-eb273c820e38",
+          "7d0cbd5a-1e4f-4b90-903f-b3c930954765"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q029",
+        "type": "cross_clause",
+        "question": "等待期内确诊中度疾病后，对疾病豁免保险费有什么影响？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": true,
+        "latency_ms": 30.7,
+        "returned_parent_ids": [
+          "7d0cbd5a-1e4f-4b90-903f-b3c930954765",
+          "eff1a733-c005-4324-a84b-af4c0145b0da",
+          "c80e1077-9aee-4052-b64c-a013e0cd9af3",
+          "43b3d3fa-91da-41df-bc21-7074c3fae4f3"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q030",
+        "type": "no_answer",
+        "question": "这款产品去年的实际理赔率是多少？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": false,
+        "latency_ms": 36.2,
+        "returned_parent_ids": [
+          "54935bdd-2bd3-4654-9ca0-cf95248e324d",
+          "ae7a4620-e8b5-46bd-b13f-3a0117bb77c4",
+          "20743b13-ce72-4c9f-a42f-c4e9344edfe1",
+          "a41d745e-3db3-4015-a7ea-393337310ef2",
+          "a1f1f651-ee44-4eeb-beae-eb273c820e38"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q031",
+        "type": "single_clause",
+        "question": "自签收合同后我有多长时间可以无息退保？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": true,
+        "latency_ms": 37.0,
+        "returned_parent_ids": [
+          "e28b287d-a0ca-411d-91e1-fd8fd7e6ed3a",
+          "410ac22b-cddc-4e5d-8d0a-f1172138b1be",
+          "e83ba1ff-38d2-453d-b1bc-a2bc11191996",
+          "10913271-c788-4d4f-bd27-1807616b3c2c",
+          "af5e211b-4983-47a4-9f35-de0a4afb6d7d"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q032",
+        "type": "single_clause",
+        "question": "这份保单的保证续保期间是多少年？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": true,
+        "latency_ms": 34.1,
+        "returned_parent_ids": [
+          "fe6c74cd-46dd-4b96-9595-a5037ad93c20",
+          "027523ba-d071-46e8-8d0a-341e2c75ae15",
+          "410ac22b-cddc-4e5d-8d0a-f1172138b1be",
+          "d4fa89ee-44b7-4cc1-8e52-7aa8a9d398b2"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q033",
+        "type": "single_clause",
+        "question": "如果等待期内确诊重大疾病会怎么处理？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": true,
+        "latency_ms": 34.7,
+        "returned_parent_ids": [
+          "410ac22b-cddc-4e5d-8d0a-f1172138b1be",
+          "e34bc6db-ca09-462c-ab88-8dea77e9e2b9",
+          "2030c472-dd89-4e07-8b7b-91555e55ee55",
+          "f6ee608f-5fed-44e7-8761-b8a914d14cea",
+          "7706becf-a360-4438-b31e-6a79f12b94d3"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q034",
+        "type": "single_clause",
+        "question": "我没用医保结算的话，一般住院医疗赔付比例是多少？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": true,
+        "latency_ms": 36.3,
+        "returned_parent_ids": [
+          "968c9e78-dcd0-4704-8531-c437a90d7b28",
+          "39e756fd-d00e-4282-acb7-e68af7a43683",
+          "af5e211b-4983-47a4-9f35-de0a4afb6d7d"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q035",
+        "type": "cross_clause",
+        "question": "投保时选了1万元免赔额，连续几年没理赔的话免赔额最多能降多少？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": true,
+        "latency_ms": 34.1,
+        "returned_parent_ids": [
+          "af5e211b-4983-47a4-9f35-de0a4afb6d7d",
+          "39e756fd-d00e-4282-acb7-e68af7a43683"
+        ],
+        "returned_count": 2,
+        "leak_count": 0,
+        "recall": 0.5,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q036",
+        "type": "no_answer",
+        "question": "这款产品去年的实际理赔率是多少？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": false,
+        "latency_ms": 43.9,
+        "returned_parent_ids": [
+          "09c268b4-44e2-4e15-b4e0-ee8b3734b13c",
+          "e67ae3cc-cf25-4ad6-becb-312c08791c87",
+          "41532d53-be77-4a6a-93dc-1ef5c86c5dcd",
+          "968c9e78-dcd0-4704-8531-c437a90d7b28"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q037",
+        "type": "single_clause",
+        "question": "犹豫期内解除合同需要提供哪些材料？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": true,
+        "latency_ms": 38.1,
+        "returned_parent_ids": [
+          "f0694a76-d524-4740-b870-860f5bd491db",
+          "23835231-4369-43b1-b40f-8c448ab76e7c",
+          "1abae18a-875b-4089-ad64-a0bc45c2deb5",
+          "effa1f7f-d7b4-444e-813f-393200c39538",
+          "38d3c48b-f8c8-4bdb-aa80-1dd1420e0912"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 0.5
+      },
+      {
+        "id": "Q038",
+        "type": "single_clause",
+        "question": "这款产品的等待期是多久？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": true,
+        "latency_ms": 37.2,
+        "returned_parent_ids": [
+          "38d3c48b-f8c8-4bdb-aa80-1dd1420e0912",
+          "1abae18a-875b-4089-ad64-a0bc45c2deb5",
+          "23835231-4369-43b1-b40f-8c448ab76e7c",
+          "475038d8-60b5-42e2-9156-de898d76634f"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q039",
+        "type": "single_clause",
+        "question": "轻度疾病保险金最多能给付几次？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": true,
+        "latency_ms": 40.9,
+        "returned_parent_ids": [
+          "7730534f-7f20-444c-8815-d6c4641b1ff9",
+          "0f0000e9-c5aa-4b7b-841b-60d6cb2f0d49",
+          "6dce74ca-96d8-43de-bb94-a56d1dcbde4a"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q040",
+        "type": "single_clause",
+        "question": "宽限期内发生保险事故，公司怎么处理？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": true,
+        "latency_ms": 33.2,
+        "returned_parent_ids": [
+          "273ca607-f58f-46fa-9308-425e0c7796fd",
+          "4189c451-9199-4234-b124-48398f90d737",
+          "4652ba6d-11ed-450d-b0fc-19b495b3e695",
+          "38d3c48b-f8c8-4bdb-aa80-1dd1420e0912",
+          "1abae18a-875b-4089-ad64-a0bc45c2deb5"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q041",
+        "type": "cross_clause",
+        "question": "投保这份合同后，重疾和轻症分别能赔多少次？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": true,
+        "latency_ms": 35.3,
+        "returned_parent_ids": [
+          "475038d8-60b5-42e2-9156-de898d76634f",
+          "e8f09947-f51c-4898-b080-05e792e7d710",
+          "7730534f-7f20-444c-8815-d6c4641b1ff9",
+          "9ea237c9-e2a6-4c61-b43d-438f0db9b76f",
+          "f0d7945b-8fa4-4d80-821b-598f97e0bcd6"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q042",
+        "type": "no_answer",
+        "question": "这款产品去年的实际理赔率是多少？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": false,
+        "latency_ms": 40.3,
+        "returned_parent_ids": [
+          "c43f1b58-1663-46e7-8b4d-0db584c41091",
+          "119c417f-b470-4edf-8416-e3ae1da4399c",
+          "85f305a8-6a23-4044-a3e3-96b015d80173",
+          "8c9dc29b-1a88-4361-8145-06d5188df136",
+          "01586fbd-f096-4f07-8d56-a8492abc1133"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q043",
+        "type": "single_clause",
+        "question": "投保人要求解除合同后，保险公司多久退还现金价值？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": true,
+        "latency_ms": 40.2,
+        "returned_parent_ids": [
+          "54874027-e065-417e-af4f-8361431599fd",
+          "6b464ca8-e0c7-4e79-b29f-0f57c50c6408",
+          "fd29a091-6e45-4121-bc5a-af9342e80457",
+          "4a7bbdd8-3dbb-4fb0-a215-9c072be36a75",
+          "70ecb855-1195-47fb-8a51-cb5e0f659c47"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q044",
+        "type": "single_clause",
+        "question": "被保险人发生职业变更后，多少天内要书面通知保险公司？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": true,
+        "latency_ms": 32.4,
+        "returned_parent_ids": [
+          "70ecb855-1195-47fb-8a51-cb5e0f659c47",
+          "5773cf91-e454-430d-a41d-3441f6c80e0b",
+          "eaf7e15a-b7b5-41ec-a661-e1c2cfa979df",
+          "21602479-4f42-462b-a860-91609c0f905a",
+          "54874027-e065-417e-af4f-8361431599fd"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q045",
+        "type": "single_clause",
+        "question": "身故保险金受益人没有指定份额时，各受益人怎么分？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": true,
+        "latency_ms": 32.5,
+        "returned_parent_ids": [
+          "a7409bc0-5542-47f1-9071-866936d32ddd",
+          "82e53df1-a1fb-4bb1-88b2-b77e391a9006",
+          "df729519-5a20-43fa-b966-ac645a1911c5",
+          "cc0c6d77-10c7-43df-bb77-8a2fb82235db",
+          "6b464ca8-e0c7-4e79-b29f-0f57c50c6408"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q046",
+        "type": "single_clause",
+        "question": "意外伤害导致第一级伤残，保险金给付比例是多少？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": true,
+        "latency_ms": 53.6,
+        "returned_parent_ids": [
+          "28854474-2907-4f0e-bb83-b208dc81a01b",
+          "82e53df1-a1fb-4bb1-88b2-b77e391a9006",
+          "6b464ca8-e0c7-4e79-b29f-0f57c50c6408",
+          "3d540a25-3e8f-4a90-863b-0bcb95263d50"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q047",
+        "type": "cross_clause",
+        "question": "被保险人职业变更为拒保职业后，合同如何处理且此前职业变更要不要通知？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": true,
+        "latency_ms": 33.3,
+        "returned_parent_ids": [
+          "70ecb855-1195-47fb-8a51-cb5e0f659c47",
+          "eaf7e15a-b7b5-41ec-a661-e1c2cfa979df",
+          "54874027-e065-417e-af4f-8361431599fd",
+          "5773cf91-e454-430d-a41d-3441f6c80e0b",
+          "a7409bc0-5542-47f1-9071-866936d32ddd"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q048",
+        "type": "no_answer",
+        "question": "这款意外险去年的理赔率是多少？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": false,
+        "latency_ms": 45.2,
+        "returned_parent_ids": [
+          "28854474-2907-4f0e-bb83-b208dc81a01b",
+          "9682bcf1-b892-4d59-a61c-e123d226fe2a",
+          "c5b5188f-56f6-4454-b40f-c39f01290d85",
+          "726f9f23-d611-4a53-8861-4a8da602a692",
+          "3d540a25-3e8f-4a90-863b-0bcb95263d50"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q049",
+        "type": "single_clause",
+        "question": "签收合同后犹豫期是多少天，退保要扣多少钱？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": true,
+        "latency_ms": 36.5,
+        "returned_parent_ids": [
+          "479240a6-7c5d-4fb8-8025-78ac39ba7df4",
+          "220847ef-85b3-4cb1-81c5-ac7c5fd62dde",
+          "219e4bd9-baf6-4bc3-9976-104368c5ec33",
+          "4e6b4949-bf1f-4827-a570-531f212eead6",
+          "eaf16870-d711-4777-8a42-b374eb195a73"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q050",
+        "type": "single_clause",
+        "question": "有效保险金额每年按什么额度增加？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": true,
+        "latency_ms": 38.5,
+        "returned_parent_ids": [
+          "21d69098-fe68-49a5-9bf0-ce86c76d8fe4",
+          "ba05081f-2f2d-4480-bda1-940d0f94cd57",
+          "918f8904-0cd7-45d0-9ed3-fba735130918",
+          "d9fd150f-5456-4a8b-973a-e475de35fca0",
+          "f4ebfdc7-b4b8-4888-849e-91ec3f3b010c"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q051",
+        "type": "single_clause",
+        "question": "分期交费到期没交，宽限期是多久？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": true,
+        "latency_ms": 32.9,
+        "returned_parent_ids": [
+          "338619c6-93e7-46f7-ae7e-750fa2d0bf13",
+          "bb0ccfeb-9073-4e5e-8749-fc6156b0058e",
+          "410eca8b-c3cb-4074-bb8c-f42244951b42",
+          "a3f94251-3b0b-4aca-8cdf-b3488c722d6d",
+          "9443d8c1-149d-40b4-84d4-231a0ad8afc4"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q052",
+        "type": "single_clause",
+        "question": "保单贷款最多能贷现金价值的多少，期限多长？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": true,
+        "latency_ms": 32.7,
+        "returned_parent_ids": [
+          "4e6b4949-bf1f-4827-a570-531f212eead6",
+          "40cbbf66-d69c-4f02-a440-25bcbaad0d56",
+          "410eca8b-c3cb-4074-bb8c-f42244951b42",
+          "c99d3574-5b92-4dce-9e7e-c24773fad3fa",
+          "1a1710e2-6bd4-4ac4-9391-b6f56ba731e6"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q053",
+        "type": "cross_clause",
+        "question": "分红怎么领取？选了购买交清保额后身故怎么赔？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": true,
+        "latency_ms": 32.6,
+        "returned_parent_ids": [
+          "f4ebfdc7-b4b8-4888-849e-91ec3f3b010c",
+          "a3f94251-3b0b-4aca-8cdf-b3488c722d6d",
+          "c2adaf81-8230-4b09-b896-c4f651f0b497"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 0.5,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q054",
+        "type": "no_answer",
+        "question": "这款产品去年的实际分红收益率是多少？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": false,
+        "latency_ms": 28.4,
+        "returned_parent_ids": [
+          "cfd61dcb-6544-495d-bddf-fec68d4b275c",
+          "40cbbf66-d69c-4f02-a440-25bcbaad0d56",
+          "728eef4d-c9fb-488b-85b8-2cea6575e56a",
+          "b0a70ec7-b016-4b96-940f-54bdfbcccc9c",
+          "a3f94251-3b0b-4aca-8cdf-b3488c722d6d"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q055",
+        "type": "single_clause",
+        "question": "这款产品的犹豫期是几天？退保会扣多少费用？",
+        "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+        "product_id": 9,
+        "answerable": true,
+        "latency_ms": 33.2,
+        "returned_parent_ids": [
+          "dac7d409-7860-4c3d-8827-32f68ca1c40d",
+          "4a382a9a-bf17-45de-a325-1842675043e1",
+          "7a51a9e9-8d77-463d-9cb1-45046c13faa3",
+          "b532a400-8536-49ac-83c4-08aeebaeb83c",
+          "3a3b33b8-246d-4e02-99ca-780623c270e9"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q056",
+        "type": "single_clause",
+        "question": "被保险人投保年龄范围是多少？出生多少天才可以投保？",
+        "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+        "product_id": 9,
+        "answerable": true,
+        "latency_ms": 30.5,
+        "returned_parent_ids": [
+          "b6073ec1-d1b0-4e52-a711-c90dfd3a4847",
+          "0e5be955-c652-44a0-ae47-d3e48ac0ea62",
+          "e4af8b46-5f20-4285-846a-5fe1216cfdbf",
+          "e46ecc2e-a061-428a-a12a-41f91874cb3f",
+          "3a3b33b8-246d-4e02-99ca-780623c270e9"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q057",
+        "type": "single_clause",
+        "question": "分期交费到期没交保费，宽限期是多少天？期间出险赔不赔？",
+        "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+        "product_id": 9,
+        "answerable": true,
+        "latency_ms": 31.9,
+        "returned_parent_ids": [
+          "c9ec4ae3-c2ae-491a-b77e-b7dd3f4bed20",
+          "7189e6e3-c604-44bc-aa1f-7a897230ad02",
+          "dac7d409-7860-4c3d-8827-32f68ca1c40d",
+          "ae51be25-ef76-4b39-8f87-8debd78ad012",
+          "f249bc20-ab8e-45c9-ba1e-5c20bf7e611d"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q058",
+        "type": "single_clause",
+        "question": "申请保单贷款，贷款金额最高能到现金价值的多少？期限多长？",
+        "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+        "product_id": 9,
+        "answerable": true,
+        "latency_ms": 31.0,
+        "returned_parent_ids": [
+          "7a51a9e9-8d77-463d-9cb1-45046c13faa3",
+          "5fe5bc21-b5f6-483b-a439-59e3fc2e3593",
+          "b532a400-8536-49ac-83c4-08aeebaeb83c",
+          "5148a680-736d-4e46-aaaf-a0b84876f636",
+          "b2daf5f0-66dd-433b-9691-ab6b5e5438ff"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q059",
+        "type": "no_answer",
+        "question": "这款产品近三年的实际分红收益率大概是多少？",
+        "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+        "product_id": 9,
+        "answerable": false,
+        "latency_ms": 31.2,
+        "returned_parent_ids": [
+          "ae51be25-ef76-4b39-8f87-8debd78ad012",
+          "3a3b33b8-246d-4e02-99ca-780623c270e9",
+          "5fe5bc21-b5f6-483b-a439-59e3fc2e3593",
+          "b2daf5f0-66dd-433b-9691-ab6b5e5438ff"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      }
+    ],
+    "hybrid_rerank": [
+      {
+        "id": "Q001",
+        "type": "single_clause",
+        "question": "签收合同后多少天内可以无损失退保？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": true,
+        "latency_ms": 783.6,
+        "returned_parent_ids": [
+          "dd6dc0ad-eee3-4511-95ac-b279123bdd94",
+          "e8e9da97-fe0f-443d-a658-81f86971a94c",
+          "231c6ece-7a59-40f0-9dd0-455861cc8e27",
+          "8782352e-20bb-4bcd-8118-6b3106de3c39",
+          "4c412ca3-9805-490c-8812-5eb62d7cdd54"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q002",
+        "type": "single_clause",
+        "question": "分期交保费到期没交，宽限期有多少天？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": true,
+        "latency_ms": 776.4,
+        "returned_parent_ids": [
+          "08b305e3-175c-4aab-aeec-979b30d35819",
+          "dd6dc0ad-eee3-4511-95ac-b279123bdd94",
+          "e8e9da97-fe0f-443d-a658-81f86971a94c",
+          "4d12b29d-a024-4dce-a9f6-14b4f770b352",
+          "4c412ca3-9805-490c-8812-5eb62d7cdd54"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q003",
+        "type": "single_clause",
+        "question": "身故或重灾意外身故理赔，多久内要通知公司？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": true,
+        "latency_ms": 1161.3,
+        "returned_parent_ids": [
+          "df520a1c-9e17-4e9f-8f54-6febb3cdc07c",
+          "4c412ca3-9805-490c-8812-5eb62d7cdd54",
+          "f986ca5e-c233-4c87-920f-dbcec5952a7d",
+          "676ea7ae-ffe2-4b4b-b33a-df0540447c2f",
+          "6309716d-c740-4223-a0d8-100969deb980"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q004",
+        "type": "single_clause",
+        "question": "保单贷款最高能贷到现金价值的多少？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": true,
+        "latency_ms": 649.3,
+        "returned_parent_ids": [
+          "6049d34b-0b17-4d15-b5c7-e6ce77577c39",
+          "354111d6-64ff-4999-a5bd-3331f8136108",
+          "00142254-1b3f-42eb-9694-c90e4c19401f",
+          "8782352e-20bb-4bcd-8118-6b3106de3c39"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q005",
+        "type": "cross_clause",
+        "question": "在保单生效后生病，我不如实告知会怎样，公司多久不能解除？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": true,
+        "latency_ms": 950.1,
+        "returned_parent_ids": [
+          "e8e9da97-fe0f-443d-a658-81f86971a94c",
+          "cadb277c-b528-45a2-8bc7-fc623837ca42",
+          "dd6dc0ad-eee3-4511-95ac-b279123bdd94",
+          "5721c765-1b34-49f2-91c2-ba653263754d",
+          "231c6ece-7a59-40f0-9dd0-455861cc8e27"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q006",
+        "type": "no_answer",
+        "question": "这款分红险去年实际的分红收益率是多少？",
+        "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+        "product_id": 7,
+        "answerable": false,
+        "latency_ms": 1228.8,
+        "returned_parent_ids": [
+          "71acc2de-298e-4e34-9309-263c5c882b71",
+          "d70d9703-d12d-4963-8a4d-d6a09c09969a",
+          "0d4a6e6d-8450-4523-8a28-7a0ced4504e4",
+          "00142254-1b3f-42eb-9694-c90e4c19401f"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q007",
+        "type": "single_clause",
+        "question": "这款保险对被保险学生的年龄有什么要求？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": true,
+        "latency_ms": 482.2,
+        "returned_parent_ids": [
+          "8ef7db15-f4e0-4304-95f4-05c79c667651",
+          "c52aa3c0-5f2c-4c38-8716-f78c9d852897",
+          "d992a891-1f76-4ddd-8334-048b7b0afb8a",
+          "30eaa574-ac25-47d2-892d-9f6ea0b0a07f",
+          "4262b5b5-8ceb-4f84-b3a9-888c19b7e036"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q008",
+        "type": "single_clause",
+        "question": "如果选分期交费，交费延长期是多少天？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": true,
+        "latency_ms": 477.5,
+        "returned_parent_ids": [
+          "8d3aae95-f13a-4f1d-9f82-4c1e5e2e4ed8",
+          "68f4bd1d-91ae-463c-9c92-e186fd2c24a8",
+          "0bc45a31-3bc4-4fd0-ae60-7c45db6c4957",
+          "c52aa3c0-5f2c-4c38-8716-f78c9d852897",
+          "f09b150c-fc28-43b2-8723-b63798a4ea22"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q009",
+        "type": "single_clause",
+        "question": "意外伤残保险金申请需要提交哪些材料？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": true,
+        "latency_ms": 416.8,
+        "returned_parent_ids": [
+          "b45a9d77-9307-4d1e-89b5-b8dbb7f11c24",
+          "1bfa8101-5582-457c-bd5a-5ebe7849a48c",
+          "cf493c61-3350-42fa-99c4-752fdcb224dd",
+          "09b05d9d-4d23-4db8-893f-189cc964673f",
+          "f09b150c-fc28-43b2-8723-b63798a4ea22"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q010",
+        "type": "single_clause",
+        "question": "被保险人因意外伤害身故，需要在多少天内发生身故？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": true,
+        "latency_ms": 586.5,
+        "returned_parent_ids": [
+          "4262b5b5-8ceb-4f84-b3a9-888c19b7e036",
+          "b7f953a9-3176-491b-b6c2-9f964c5de558",
+          "09b05d9d-4d23-4db8-893f-189cc964673f",
+          "f09b150c-fc28-43b2-8723-b63798a4ea22"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q011",
+        "type": "cross_clause",
+        "question": "如果被保险人因意外伤害身故，已领取的伤残保险金会怎么处理？需要哪些证明材料？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": true,
+        "latency_ms": 370.3,
+        "returned_parent_ids": [
+          "4262b5b5-8ceb-4f84-b3a9-888c19b7e036",
+          "cf493c61-3350-42fa-99c4-752fdcb224dd",
+          "b45a9d77-9307-4d1e-89b5-b8dbb7f11c24",
+          "1bfa8101-5582-457c-bd5a-5ebe7849a48c",
+          "b7f953a9-3176-491b-b6c2-9f964c5de558"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q012",
+        "type": "no_answer",
+        "question": "这款学生意外险去年的理赔率是多少？",
+        "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+        "product_id": 12,
+        "answerable": false,
+        "latency_ms": 400.7,
+        "returned_parent_ids": [
+          "09b05d9d-4d23-4db8-893f-189cc964673f",
+          "b7f953a9-3176-491b-b6c2-9f964c5de558",
+          "0bc45a31-3bc4-4fd0-ae60-7c45db6c4957",
+          "8ef7db15-f4e0-4304-95f4-05c79c667651",
+          "8f53f11f-e317-4e42-b919-727290dc4a7e"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q013",
+        "type": "single_clause",
+        "question": "这款保险的犹豫期是多少天？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": true,
+        "latency_ms": 498.9,
+        "returned_parent_ids": [
+          "3d9025db-f12a-4084-9cdd-7fb5bbcd8934",
+          "28179f1a-565e-4379-b706-6dea0441e50f",
+          "0afd33da-bd19-4007-888f-d32546ef2cbe",
+          "8631cfa7-47c9-497c-aca1-05c098b0e6f3",
+          "3d1ff800-0ab5-4bf9-a61b-393e8a80f34e"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q014",
+        "type": "single_clause",
+        "question": "初次投保时被保险人的年龄范围是多少？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": true,
+        "latency_ms": 476.1,
+        "returned_parent_ids": [
+          "0afd33da-bd19-4007-888f-d32546ef2cbe",
+          "1f29bd03-e3c1-4303-8cf2-3a43bd3b6b61",
+          "862d8b59-2132-4f29-8b85-4234a0e9301e",
+          "28474bae-53a9-4a6c-8da9-ee7e6b2175c3",
+          "2eb229c3-c4f3-445d-83e2-7322d38980cf"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q015",
+        "type": "single_clause",
+        "question": "可选责任一般是哪一项，可以单独投保吗？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": true,
+        "latency_ms": 521.8,
+        "returned_parent_ids": [
+          "93ff854a-d44d-4cbf-bb54-d66d7b2cebe4",
+          "431e05a3-b673-4748-aed2-d1be997077a3",
+          "2eb229c3-c4f3-445d-83e2-7322d38980cf",
+          "28474bae-53a9-4a6c-8da9-ee7e6b2175c3"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q016",
+        "type": "single_clause",
+        "question": "重大疾病住院护工费用保险金的累计给付天数上限是多少？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": true,
+        "latency_ms": 473.4,
+        "returned_parent_ids": [
+          "1ee531f6-fd47-4c1d-ac1c-c443086de201",
+          "39a87650-b36b-406a-bac5-3de6d9f3e0bf",
+          "24af35d7-c04c-4a65-85b6-38a7789875a5",
+          "2eb229c3-c4f3-445d-83e2-7322d38980cf"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q017",
+        "type": "cross_clause",
+        "question": "如果异地转诊住院，交通和住宿费每天能赔多少？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": true,
+        "latency_ms": 500.2,
+        "returned_parent_ids": [
+          "39a87650-b36b-406a-bac5-3de6d9f3e0bf",
+          "b8e7903a-b888-45c6-9977-7d93ce0ab786",
+          "93ff854a-d44d-4cbf-bb54-d66d7b2cebe4"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q018",
+        "type": "no_answer",
+        "question": "这款产品去年的理赔率是多少？",
+        "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+        "product_id": 6,
+        "answerable": false,
+        "latency_ms": 426.0,
+        "returned_parent_ids": [
+          "28474bae-53a9-4a6c-8da9-ee7e6b2175c3",
+          "b8e7903a-b888-45c6-9977-7d93ce0ab786",
+          "3d1ff800-0ab5-4bf9-a61b-393e8a80f34e",
+          "0afd33da-bd19-4007-888f-d32546ef2cbe",
+          "2217f49c-04c7-44d6-bf33-09d365ffbfd0"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q019",
+        "type": "single_clause",
+        "question": "这款保险的等待期是多久？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": true,
+        "latency_ms": 546.1,
+        "returned_parent_ids": [
+          "3c06f89c-e3c6-444d-a2d8-f69022388f7f",
+          "c83b7521-7802-4579-a90f-002e5f55e748",
+          "ed9ee185-7215-4e2f-9529-af66f6a11102"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q020",
+        "type": "single_clause",
+        "question": "中度疾病保险金按基本保险金额的多少给付？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": true,
+        "latency_ms": 366.3,
+        "returned_parent_ids": [
+          "ed9ee185-7215-4e2f-9529-af66f6a11102",
+          "34326bbe-cc56-4f20-86b6-a73f0436e60f"
+        ],
+        "returned_count": 2,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q021",
+        "type": "single_clause",
+        "question": "签收合同后多少天内可以无息退保？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": true,
+        "latency_ms": 556.2,
+        "returned_parent_ids": [
+          "c83b7521-7802-4579-a90f-002e5f55e748",
+          "3c06f89c-e3c6-444d-a2d8-f69022388f7f",
+          "04119526-52ec-42a8-a011-ef70b69f6039",
+          "723fdd2c-ef24-4d13-b8b9-063347067d9e"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q022",
+        "type": "single_clause",
+        "question": "未按时交续期保费的宽限期是多少天？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": true,
+        "latency_ms": 519.2,
+        "returned_parent_ids": [
+          "d7f07a20-0864-4a03-915a-a666c391f954",
+          "3c06f89c-e3c6-444d-a2d8-f69022388f7f",
+          "723fdd2c-ef24-4d13-b8b9-063347067d9e",
+          "46ca234a-bbda-47bb-a150-3c1154efc3d6",
+          "c83b7521-7802-4579-a90f-002e5f55e748"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q023",
+        "type": "cross_clause",
+        "question": "如果同时在等待期后确诊轻度和中度疾病，每年最多能赔多少次？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": true,
+        "latency_ms": 608.5,
+        "returned_parent_ids": [
+          "ed9ee185-7215-4e2f-9529-af66f6a11102",
+          "34326bbe-cc56-4f20-86b6-a73f0436e60f"
+        ],
+        "returned_count": 2,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q024",
+        "type": "no_answer",
+        "question": "这款产品去年理赔率是多少？",
+        "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+        "product_id": 1,
+        "answerable": false,
+        "latency_ms": 398.9,
+        "returned_parent_ids": [
+          "ed9ee185-7215-4e2f-9529-af66f6a11102",
+          "b07c28df-894b-42da-b05e-c4b6536c00dd",
+          "42f387f4-559d-422e-88ed-7fbae4e01e43",
+          "d8580928-c997-4528-98dd-1e093b8f7156"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q025",
+        "type": "single_clause",
+        "question": "这款保险的犹豫期有多少天？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": true,
+        "latency_ms": 447.3,
+        "returned_parent_ids": [
+          "d5b54e8c-13f6-49e5-a3c8-234e943f61f8",
+          "da3e5e2e-08de-402d-8965-cd8fd2e37323",
+          "7d0cbd5a-1e4f-4b90-903f-b3c930954765",
+          "95c84150-3f27-41a1-876f-01ae30343f1b",
+          "13bf48ae-05d5-4a15-aa82-8d99a98b3645"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q026",
+        "type": "single_clause",
+        "question": "等待期有多长时间，期间确诊重疾怎么处理？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": true,
+        "latency_ms": 505.4,
+        "returned_parent_ids": [
+          "7d0cbd5a-1e4f-4b90-903f-b3c930954765",
+          "43b3d3fa-91da-41df-bc21-7074c3fae4f3",
+          "eff1a733-c005-4324-a84b-af4c0145b0da"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q027",
+        "type": "single_clause",
+        "question": "意外导致首次重大疾病能赔基本保额的多少比例？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": true,
+        "latency_ms": 352.4,
+        "returned_parent_ids": [
+          "eff1a733-c005-4324-a84b-af4c0145b0da",
+          "43b3d3fa-91da-41df-bc21-7074c3fae4f3"
+        ],
+        "returned_count": 2,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q028",
+        "type": "single_clause",
+        "question": "分期交费的话宽限期是多少天，期间出险怎么赔？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": true,
+        "latency_ms": 718.7,
+        "returned_parent_ids": [
+          "95c84150-3f27-41a1-876f-01ae30343f1b",
+          "bb1301da-b270-47d9-aeca-82c244f3aa04",
+          "7d0cbd5a-1e4f-4b90-903f-b3c930954765",
+          "d5b54e8c-13f6-49e5-a3c8-234e943f61f8",
+          "43b3d3fa-91da-41df-bc21-7074c3fae4f3"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q029",
+        "type": "cross_clause",
+        "question": "等待期内确诊中度疾病后，对疾病豁免保险费有什么影响？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": true,
+        "latency_ms": 458.5,
+        "returned_parent_ids": [
+          "7d0cbd5a-1e4f-4b90-903f-b3c930954765",
+          "eff1a733-c005-4324-a84b-af4c0145b0da",
+          "43b3d3fa-91da-41df-bc21-7074c3fae4f3"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q030",
+        "type": "no_answer",
+        "question": "这款产品去年的实际理赔率是多少？",
+        "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+        "product_id": 2,
+        "answerable": false,
+        "latency_ms": 538.7,
+        "returned_parent_ids": [
+          "eff1a733-c005-4324-a84b-af4c0145b0da",
+          "266b98a5-ca88-4e4b-beb7-a47464697122",
+          "20743b13-ce72-4c9f-a42f-c4e9344edfe1"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q031",
+        "type": "single_clause",
+        "question": "自签收合同后我有多长时间可以无息退保？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": true,
+        "latency_ms": 390.9,
+        "returned_parent_ids": [
+          "e28b287d-a0ca-411d-91e1-fd8fd7e6ed3a",
+          "410ac22b-cddc-4e5d-8d0a-f1172138b1be",
+          "95cd94bf-dc03-42bc-b749-cd5dc90c5ba1",
+          "027523ba-d071-46e8-8d0a-341e2c75ae15",
+          "10913271-c788-4d4f-bd27-1807616b3c2c"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q032",
+        "type": "single_clause",
+        "question": "这份保单的保证续保期间是多少年？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": true,
+        "latency_ms": 348.5,
+        "returned_parent_ids": [
+          "fe6c74cd-46dd-4b96-9595-a5037ad93c20",
+          "410ac22b-cddc-4e5d-8d0a-f1172138b1be",
+          "af5e211b-4983-47a4-9f35-de0a4afb6d7d",
+          "10913271-c788-4d4f-bd27-1807616b3c2c"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q033",
+        "type": "single_clause",
+        "question": "如果等待期内确诊重大疾病会怎么处理？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": true,
+        "latency_ms": 357.1,
+        "returned_parent_ids": [
+          "410ac22b-cddc-4e5d-8d0a-f1172138b1be",
+          "f6ee608f-5fed-44e7-8761-b8a914d14cea",
+          "e34bc6db-ca09-462c-ab88-8dea77e9e2b9",
+          "7706becf-a360-4438-b31e-6a79f12b94d3",
+          "7a0b7a7c-c566-4748-b83b-443e249b241d"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q034",
+        "type": "single_clause",
+        "question": "我没用医保结算的话，一般住院医疗赔付比例是多少？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": true,
+        "latency_ms": 397.8,
+        "returned_parent_ids": [
+          "968c9e78-dcd0-4704-8531-c437a90d7b28",
+          "39e756fd-d00e-4282-acb7-e68af7a43683",
+          "af5e211b-4983-47a4-9f35-de0a4afb6d7d"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q035",
+        "type": "cross_clause",
+        "question": "投保时选了1万元免赔额，连续几年没理赔的话免赔额最多能降多少？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": true,
+        "latency_ms": 497.1,
+        "returned_parent_ids": [
+          "af5e211b-4983-47a4-9f35-de0a4afb6d7d",
+          "39e756fd-d00e-4282-acb7-e68af7a43683"
+        ],
+        "returned_count": 2,
+        "leak_count": 0,
+        "recall": 0.5,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q036",
+        "type": "no_answer",
+        "question": "这款产品去年的实际理赔率是多少？",
+        "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+        "product_id": 5,
+        "answerable": false,
+        "latency_ms": 717.7,
+        "returned_parent_ids": [
+          "09c268b4-44e2-4e15-b4e0-ee8b3734b13c",
+          "968c9e78-dcd0-4704-8531-c437a90d7b28",
+          "af5e211b-4983-47a4-9f35-de0a4afb6d7d"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q037",
+        "type": "single_clause",
+        "question": "犹豫期内解除合同需要提供哪些材料？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": true,
+        "latency_ms": 520.8,
+        "returned_parent_ids": [
+          "23835231-4369-43b1-b40f-8c448ab76e7c",
+          "f0694a76-d524-4740-b870-860f5bd491db",
+          "effa1f7f-d7b4-444e-813f-393200c39538",
+          "38d3c48b-f8c8-4bdb-aa80-1dd1420e0912",
+          "1abae18a-875b-4089-ad64-a0bc45c2deb5"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q038",
+        "type": "single_clause",
+        "question": "这款产品的等待期是多久？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": true,
+        "latency_ms": 463.6,
+        "returned_parent_ids": [
+          "38d3c48b-f8c8-4bdb-aa80-1dd1420e0912",
+          "23835231-4369-43b1-b40f-8c448ab76e7c",
+          "273ca607-f58f-46fa-9308-425e0c7796fd",
+          "0b41102b-4a73-4a99-931b-4af4d64f34e1"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q039",
+        "type": "single_clause",
+        "question": "轻度疾病保险金最多能给付几次？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": true,
+        "latency_ms": 776.9,
+        "returned_parent_ids": [
+          "7730534f-7f20-444c-8815-d6c4641b1ff9",
+          "0f0000e9-c5aa-4b7b-841b-60d6cb2f0d49",
+          "475038d8-60b5-42e2-9156-de898d76634f"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q040",
+        "type": "single_clause",
+        "question": "宽限期内发生保险事故，公司怎么处理？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": true,
+        "latency_ms": 355.3,
+        "returned_parent_ids": [
+          "273ca607-f58f-46fa-9308-425e0c7796fd",
+          "38d3c48b-f8c8-4bdb-aa80-1dd1420e0912",
+          "1abae18a-875b-4089-ad64-a0bc45c2deb5",
+          "4189c451-9199-4234-b124-48398f90d737",
+          "3c070eee-f04e-4167-80c8-a57bafb991f0"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q041",
+        "type": "cross_clause",
+        "question": "投保这份合同后，重疾和轻症分别能赔多少次？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": true,
+        "latency_ms": 870.5,
+        "returned_parent_ids": [
+          "7730534f-7f20-444c-8815-d6c4641b1ff9",
+          "0f0000e9-c5aa-4b7b-841b-60d6cb2f0d49",
+          "475038d8-60b5-42e2-9156-de898d76634f"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q042",
+        "type": "no_answer",
+        "question": "这款产品去年的实际理赔率是多少？",
+        "clause_name": "复星联合医联有盟重疾险条款.pdf",
+        "product_id": 3,
+        "answerable": false,
+        "latency_ms": 442.3,
+        "returned_parent_ids": [
+          "c43f1b58-1663-46e7-8b4d-0db584c41091",
+          "5beef923-7006-44f4-a091-ed031ebbcdb4",
+          "85f305a8-6a23-4044-a3e3-96b015d80173",
+          "7730534f-7f20-444c-8815-d6c4641b1ff9",
+          "f6703219-dca3-41af-ab6a-2bc82e4b2f7e"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q043",
+        "type": "single_clause",
+        "question": "投保人要求解除合同后，保险公司多久退还现金价值？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": true,
+        "latency_ms": 424.3,
+        "returned_parent_ids": [
+          "54874027-e065-417e-af4f-8361431599fd",
+          "70ecb855-1195-47fb-8a51-cb5e0f659c47",
+          "fd29a091-6e45-4121-bc5a-af9342e80457",
+          "21602479-4f42-462b-a860-91609c0f905a",
+          "6b464ca8-e0c7-4e79-b29f-0f57c50c6408"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q044",
+        "type": "single_clause",
+        "question": "被保险人发生职业变更后，多少天内要书面通知保险公司？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": true,
+        "latency_ms": 370.2,
+        "returned_parent_ids": [
+          "70ecb855-1195-47fb-8a51-cb5e0f659c47",
+          "eaf7e15a-b7b5-41ec-a661-e1c2cfa979df",
+          "5773cf91-e454-430d-a41d-3441f6c80e0b",
+          "fd29a091-6e45-4121-bc5a-af9342e80457",
+          "21602479-4f42-462b-a860-91609c0f905a"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q045",
+        "type": "single_clause",
+        "question": "身故保险金受益人没有指定份额时，各受益人怎么分？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": true,
+        "latency_ms": 463.1,
+        "returned_parent_ids": [
+          "a7409bc0-5542-47f1-9071-866936d32ddd",
+          "cc0c6d77-10c7-43df-bb77-8a2fb82235db",
+          "6b464ca8-e0c7-4e79-b29f-0f57c50c6408",
+          "21602479-4f42-462b-a860-91609c0f905a",
+          "3d540a25-3e8f-4a90-863b-0bcb95263d50"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q046",
+        "type": "single_clause",
+        "question": "意外伤害导致第一级伤残，保险金给付比例是多少？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": true,
+        "latency_ms": 410.0,
+        "returned_parent_ids": [
+          "28854474-2907-4f0e-bb83-b208dc81a01b",
+          "c5b5188f-56f6-4454-b40f-c39f01290d85",
+          "374df990-ec7b-4ebb-b184-49f7e8109706",
+          "3d540a25-3e8f-4a90-863b-0bcb95263d50"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q047",
+        "type": "cross_clause",
+        "question": "被保险人职业变更为拒保职业后，合同如何处理且此前职业变更要不要通知？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": true,
+        "latency_ms": 463.9,
+        "returned_parent_ids": [
+          "70ecb855-1195-47fb-8a51-cb5e0f659c47",
+          "eaf7e15a-b7b5-41ec-a661-e1c2cfa979df",
+          "fd29a091-6e45-4121-bc5a-af9342e80457",
+          "54874027-e065-417e-af4f-8361431599fd",
+          "486167be-03d6-4680-8e2f-24347b8f2b94"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q048",
+        "type": "no_answer",
+        "question": "这款意外险去年的理赔率是多少？",
+        "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+        "product_id": 11,
+        "answerable": false,
+        "latency_ms": 551.0,
+        "returned_parent_ids": [
+          "9682bcf1-b892-4d59-a61c-e123d226fe2a",
+          "cc0c6d77-10c7-43df-bb77-8a2fb82235db",
+          "374df990-ec7b-4ebb-b184-49f7e8109706",
+          "28854474-2907-4f0e-bb83-b208dc81a01b",
+          "3d540a25-3e8f-4a90-863b-0bcb95263d50"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q049",
+        "type": "single_clause",
+        "question": "签收合同后犹豫期是多少天，退保要扣多少钱？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": true,
+        "latency_ms": 630.4,
+        "returned_parent_ids": [
+          "479240a6-7c5d-4fb8-8025-78ac39ba7df4",
+          "5fe7712f-3215-4f64-82ad-61958a9235e2",
+          "220847ef-85b3-4cb1-81c5-ac7c5fd62dde",
+          "089614df-7226-4833-a50b-45c2a6b94faa",
+          "338619c6-93e7-46f7-ae7e-750fa2d0bf13"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q050",
+        "type": "single_clause",
+        "question": "有效保险金额每年按什么额度增加？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": true,
+        "latency_ms": 571.4,
+        "returned_parent_ids": [
+          "21d69098-fe68-49a5-9bf0-ce86c76d8fe4",
+          "f4ebfdc7-b4b8-4888-849e-91ec3f3b010c",
+          "ba05081f-2f2d-4480-bda1-940d0f94cd57",
+          "d9fd150f-5456-4a8b-973a-e475de35fca0"
+        ],
+        "returned_count": 4,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q051",
+        "type": "single_clause",
+        "question": "分期交费到期没交，宽限期是多久？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": true,
+        "latency_ms": 430.3,
+        "returned_parent_ids": [
+          "338619c6-93e7-46f7-ae7e-750fa2d0bf13",
+          "410eca8b-c3cb-4074-bb8c-f42244951b42",
+          "bb0ccfeb-9073-4e5e-8749-fc6156b0058e",
+          "479240a6-7c5d-4fb8-8025-78ac39ba7df4",
+          "78da3ee8-cf2b-4040-b946-935153e7aa12"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q052",
+        "type": "single_clause",
+        "question": "保单贷款最多能贷现金价值的多少，期限多长？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": true,
+        "latency_ms": 597.9,
+        "returned_parent_ids": [
+          "4e6b4949-bf1f-4827-a570-531f212eead6",
+          "410eca8b-c3cb-4074-bb8c-f42244951b42",
+          "40cbbf66-d69c-4f02-a440-25bcbaad0d56",
+          "d9fd150f-5456-4a8b-973a-e475de35fca0",
+          "1a1710e2-6bd4-4ac4-9391-b6f56ba731e6"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q053",
+        "type": "cross_clause",
+        "question": "分红怎么领取？选了购买交清保额后身故怎么赔？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": true,
+        "latency_ms": 456.0,
+        "returned_parent_ids": [
+          "f4ebfdc7-b4b8-4888-849e-91ec3f3b010c",
+          "d9fd150f-5456-4a8b-973a-e475de35fca0",
+          "c2adaf81-8230-4b09-b896-c4f651f0b497"
+        ],
+        "returned_count": 3,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q054",
+        "type": "no_answer",
+        "question": "这款产品去年的实际分红收益率是多少？",
+        "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+        "product_id": 8,
+        "answerable": false,
+        "latency_ms": 584.1,
+        "returned_parent_ids": [
+          "cfd61dcb-6544-495d-bddf-fec68d4b275c",
+          "40cbbf66-d69c-4f02-a440-25bcbaad0d56",
+          "21d69098-fe68-49a5-9bf0-ce86c76d8fe4",
+          "3ae81c7b-5757-47ab-90b6-d702ba96fb7b",
+          "b0a70ec7-b016-4b96-940f-54bdfbcccc9c"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      },
+      {
+        "id": "Q055",
+        "type": "single_clause",
+        "question": "这款产品的犹豫期是几天？退保会扣多少费用？",
+        "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+        "product_id": 9,
+        "answerable": true,
+        "latency_ms": 385.9,
+        "returned_parent_ids": [
+          "dac7d409-7860-4c3d-8827-32f68ca1c40d",
+          "b67e05c8-2be3-4265-a07c-2bdb50675b90",
+          "4a382a9a-bf17-45de-a325-1842675043e1",
+          "c9ec4ae3-c2ae-491a-b77e-b7dd3f4bed20",
+          "d72448d7-ced6-49e6-91fc-f864e1c49c47"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q056",
+        "type": "single_clause",
+        "question": "被保险人投保年龄范围是多少？出生多少天才可以投保？",
+        "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+        "product_id": 9,
+        "answerable": true,
+        "latency_ms": 407.0,
+        "returned_parent_ids": [
+          "b6073ec1-d1b0-4e52-a711-c90dfd3a4847",
+          "0e5be955-c652-44a0-ae47-d3e48ac0ea62",
+          "e4af8b46-5f20-4285-846a-5fe1216cfdbf",
+          "e46ecc2e-a061-428a-a12a-41f91874cb3f",
+          "0ba1e357-0225-4106-8573-0feeca68031b"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q057",
+        "type": "single_clause",
+        "question": "分期交费到期没交保费，宽限期是多少天？期间出险赔不赔？",
+        "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+        "product_id": 9,
+        "answerable": true,
+        "latency_ms": 481.0,
+        "returned_parent_ids": [
+          "c9ec4ae3-c2ae-491a-b77e-b7dd3f4bed20",
+          "d72448d7-ced6-49e6-91fc-f864e1c49c47",
+          "ae51be25-ef76-4b39-8f87-8debd78ad012",
+          "7189e6e3-c604-44bc-aa1f-7a897230ad02",
+          "dac7d409-7860-4c3d-8827-32f68ca1c40d"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q058",
+        "type": "single_clause",
+        "question": "申请保单贷款，贷款金额最高能到现金价值的多少？期限多长？",
+        "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+        "product_id": 9,
+        "answerable": true,
+        "latency_ms": 541.2,
+        "returned_parent_ids": [
+          "7a51a9e9-8d77-463d-9cb1-45046c13faa3",
+          "f249bc20-ab8e-45c9-ba1e-5c20bf7e611d",
+          "b532a400-8536-49ac-83c4-08aeebaeb83c",
+          "5fe5bc21-b5f6-483b-a439-59e3fc2e3593",
+          "b2daf5f0-66dd-433b-9691-ab6b5e5438ff"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": 1.0,
+        "hit": true,
+        "rr": 1.0
+      },
+      {
+        "id": "Q059",
+        "type": "no_answer",
+        "question": "这款产品近三年的实际分红收益率大概是多少？",
+        "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+        "product_id": 9,
+        "answerable": false,
+        "latency_ms": 663.6,
+        "returned_parent_ids": [
+          "b2daf5f0-66dd-433b-9691-ab6b5e5438ff",
+          "996f0227-fed5-45c8-8ec4-a8a1bacdbb7d",
+          "e46ecc2e-a061-428a-a12a-41f91874cb3f",
+          "f249bc20-ab8e-45c9-ba1e-5c20bf7e611d",
+          "dac7d409-7860-4c3d-8827-32f68ca1c40d"
+        ],
+        "returned_count": 5,
+        "leak_count": 0,
+        "recall": null,
+        "hit": null,
+        "rr": null
+      }
+    ]
+  }
+}

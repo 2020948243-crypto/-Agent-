@@ -1,0 +1,1439 @@
+{
+  "meta": {
+    "dataset": "D:\\PYdevelop\\python_agent_project\\code\\hm-insurance\\agent-service\\data\\eval\\qa_seed.jsonl",
+    "config": "hybrid_rerank",
+    "k": 5,
+    "fetch_k": 10,
+    "generated_at": "2026-12-20 16:58:37"
+  },
+  "summary": {
+    "config": "hybrid_rerank",
+    "k": 5,
+    "n_total": 59,
+    "n_answerable": 49,
+    "n_no_answer": 10,
+    "citation_precision": 0.932,
+    "citation_hit_rate": 1.0,
+    "answer_keyword_coverage": 0.9286,
+    "answer_keyword_full_hit_rate": 0.8571,
+    "refusal_accuracy": 1.0,
+    "latency_total_p50_ms": 1006.6,
+    "latency_total_p95_ms": 1787.9,
+    "latency_retrieval_p50_ms": 505.2,
+    "latency_retrieval_p95_ms": 699.6,
+    "latency_llm_p50_ms": 501.6,
+    "latency_llm_p95_ms": 1280.6
+  },
+  "details": [
+    {
+      "id": "Q001",
+      "type": "single_clause",
+      "question": "签收合同后多少天内可以无损失退保？",
+      "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+      "answerable": true,
+      "answer": "签收合同后有15日的犹豫期，在此期间解除合同，可退还您所支付的全部保险费[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 430.7,
+      "llm_ms": 409.6,
+      "total_latency_ms": 840.3
+    },
+    {
+      "id": "Q002",
+      "type": "single_clause",
+      "question": "分期交保费到期没交，宽限期有多少天？",
+      "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+      "answerable": true,
+      "answer": "分期支付保险费的，到期未支付保险费，自保险费约定支付日次日零时起有60日的宽限期[ref-001]。若宽限期结束时仍未支付，合同自宽限期满的当日24时起效力中止[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 405.3,
+      "llm_ms": 516.1,
+      "total_latency_ms": 921.4
+    },
+    {
+      "id": "Q003",
+      "type": "single_clause",
+      "question": "身故或重灾意外身故理赔，多久内要通知公司？",
+      "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+      "answerable": true,
+      "answer": "根据条款9.1条，您、被保险人或受益人知道保险事故发生后，应当在10日内通知公司[ref-001]。该条同时说明：若保险事故的性质、原因、损失程度等难以确定，公司对无法确定的部分不承担保险责任，但公司通过其他途径已经及时知道或应当及时知道保险事故发生，或虽未及时通知但不影响公司确定上述事项的除外[ref-001]。\n\n条款中未区分身故与重大自然灾害意外身故的通知时限，均适用上述10日通知要求[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 530.6,
+      "llm_ms": 794.4,
+      "total_latency_ms": 1325.0
+    },
+    {
+      "id": "Q004",
+      "type": "single_clause",
+      "question": "保单贷款最高能贷到现金价值的多少？",
+      "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+      "answerable": true,
+      "answer": "保单贷款的本金和利息累计最高不得超过合同当时现金价值的80%[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 0.5,
+      "keyword_full_hit": false,
+      "refused": null,
+      "retrieved_parent_count": 4,
+      "retrieval_ms": 419.2,
+      "llm_ms": 486.0,
+      "total_latency_ms": 905.2
+    },
+    {
+      "id": "Q005",
+      "type": "cross_clause",
+      "question": "在保单生效后生病，我不如实告知会怎样，公司多久不能解除？",
+      "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+      "answerable": true,
+      "answer": "关于不如实告知的后果与解除权时限，条款规定如下：\n\n1. **解除权行使期限**：合同解除权自公司知道有解除事由之日起，超过30日不行使即消灭；自合同成立之日起超过2年的，公司不得解除合同，且发生保险事故的，公司承担保险责任[ref-001]。\n\n2. **不如实告知的后果**：投保时公司就您和被保险人的有关情况提出询问的，您应如实告知；如您故意或因重大过失未履行如实告知义务，足以影响公司决定是否同意承保或提高保险费率的，公司有权解除合同[ref-002]。\n   - 故意不履行如实告知义务：对合同解除前发生的保险事故，公司不承担保险责任，并不退还保险费[ref-002]。\n   - 因重大过失未履行如实告知义务且对保险事故的发生有严重影响的：对合同解除前发生的保险事故，公司不承担保险责任，但会退还保险费[ref-002]。\n\n3. **例外情形**：公司在合同订立时已经知道您未如实告知情况的，不得解除合同；发生保险事故的，公司应当承担保险责任[ref-001]。\n\n需要说明的是：条款中未提及“保单生效后生病”本身是否构成如实告知义务的违反，如实告知义务对应的是订立合同时公司询问的相关情况[ref-002]，具体情形无法仅凭上述条款确认。",
+      "cited_refs": [
+        "ref-001",
+        "ref-002"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001",
+        "ref-002"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 554.9,
+      "llm_ms": 1592.9,
+      "total_latency_ms": 2147.8
+    },
+    {
+      "id": "Q006",
+      "type": "no_answer",
+      "question": "这款分红险去年实际的分红收益率是多少？",
+      "clause_name": "中英人寿福满佳C款(悦享版)终身寿险分红型条款.pdf",
+      "answerable": false,
+      "answer": "条款中未提及该产品去年的实际分红收益率，无法确认[ref-002]。条款仅说明：保单红利是不保证的，每年根据分红保险业务的实际经营状况确定红利分配方案[ref-002]；红利累积利率不会低于当时中国人民银行公布的一年期定期存款利率[ref-003]。具体历史分红数据建议咨询保险公司或查看红利派发通知书[ref-002]。",
+      "cited_refs": [
+        "ref-002",
+        "ref-003"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [],
+      "citation_precision": null,
+      "citation_hit": null,
+      "keyword_coverage": null,
+      "keyword_full_hit": null,
+      "refused": true,
+      "retrieved_parent_count": 4,
+      "retrieval_ms": 488.0,
+      "llm_ms": 630.7,
+      "total_latency_ms": 1118.7
+    },
+    {
+      "id": "Q007",
+      "type": "single_clause",
+      "question": "这款保险对被保险学生的年龄有什么要求？",
+      "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+      "answerable": true,
+      "answer": "根据条款，被保险人须为在依法开办的学校或幼儿园注册、身体健康、能正常学习和生活的40周岁以下（含40周岁）的全日制大、中、小学学生，以及18个月以上（含18个月）的幼儿[ref-001]。周岁以法定身份证明文件中记载的出生日期为基础计算的实足年龄为准[ref-002]。",
+      "cited_refs": [
+        "ref-001",
+        "ref-002"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001",
+        "ref-004"
+      ],
+      "citation_precision": 0.5,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 445.5,
+      "llm_ms": 601.5,
+      "total_latency_ms": 1046.9
+    },
+    {
+      "id": "Q008",
+      "type": "single_clause",
+      "question": "如果选分期交费，交费延长期是多少天？",
+      "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+      "answerable": true,
+      "answer": "除另有约定外，交费延长期为20天[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 549.9,
+      "llm_ms": 488.9,
+      "total_latency_ms": 1038.8
+    },
+    {
+      "id": "Q009",
+      "type": "single_clause",
+      "question": "意外伤残保险金申请需要提交哪些材料？",
+      "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+      "answerable": true,
+      "answer": "意外伤残保险金申请需提交以下材料：\n\n1. 保险金给付申请书[ref-001]\n2. 保险单[ref-001]\n3. 被保险人身份证明[ref-001]\n4. 司法部门或保险人认可的司法鉴定机构出具的伤残鉴定书[ref-001]\n5. 保险金申请人所能提供的与确认保险事故的性质、原因、损失程度等有关的其他证明和资料[ref-001]\n\n此外，若委托他人申请，还应提供授权委托书原件、委托人和受托人的身份证明等相关证明文件[ref-002]；因特殊原因不能提供上述材料的，应提供其它合法有效的材料[ref-002]。",
+      "cited_refs": [
+        "ref-001",
+        "ref-002"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 0.5,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 431.1,
+      "llm_ms": 635.1,
+      "total_latency_ms": 1066.2
+    },
+    {
+      "id": "Q010",
+      "type": "single_clause",
+      "question": "被保险人因意外伤害身故，需要在多少天内发生身故？",
+      "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+      "answerable": true,
+      "answer": "被保险人自意外伤害发生之日起180日内因该意外伤害身故的，保险人按保险金额给付意外身故保险金[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 4,
+      "retrieval_ms": 382.7,
+      "llm_ms": 254.1,
+      "total_latency_ms": 636.8
+    },
+    {
+      "id": "Q011",
+      "type": "cross_clause",
+      "question": "如果被保险人因意外伤害身故，已领取的伤残保险金会怎么处理？需要哪些证明材料？",
+      "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+      "answerable": true,
+      "answer": "关于伤残金处理：被保险人意外身故前保险人已给付意外伤残保险金的，意外身故保险金应扣除已给付的保险金[ref-001]。各项保险金给付之和不超过该被保险人的保险金额[ref-005]。\n\n关于证明材料（意外身故保险金申请）：\n1. 保险金给付申请书[ref-002]\n2. 保险单[ref-002]\n3. 保险金申请人的身份证明[ref-002]\n4. 公安机关或司法部门、二级及二级以上医院或保险人认可的医疗机构出具的被保险人死亡证明或验尸报告；若为宣告死亡，应提供法院出具的宣告死亡证明文件[ref-002]\n5. 保险金申请人所能提供的与确认保险事故的性质、原因、损失程度等有关的其他证明和资料[ref-002]\n\n补充：因特殊原因不能提供上述材料的，应提供其它合法有效的材料；委托他人申请的，还应提供授权委托书原件、委托人和受托人的身份证明等相关证明文件[ref-004]。",
+      "cited_refs": [
+        "ref-001",
+        "ref-005",
+        "ref-002",
+        "ref-004"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001",
+        "ref-002"
+      ],
+      "citation_precision": 0.5,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 507.3,
+      "llm_ms": 1280.6,
+      "total_latency_ms": 1787.9
+    },
+    {
+      "id": "Q012",
+      "type": "no_answer",
+      "question": "这款学生意外险去年的理赔率是多少？",
+      "clause_name": "人保小学童2号Pro学平险学生幼儿意外伤害条款.pdf",
+      "answerable": false,
+      "answer": "条款中未提及该产品去年的理赔率，无法确认。",
+      "cited_refs": [],
+      "invalid_cited_refs": [],
+      "gold_refs": [],
+      "citation_precision": null,
+      "citation_hit": null,
+      "keyword_coverage": null,
+      "keyword_full_hit": null,
+      "refused": true,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 527.9,
+      "llm_ms": 331.6,
+      "total_latency_ms": 859.5
+    },
+    {
+      "id": "Q013",
+      "type": "single_clause",
+      "question": "这款保险的犹豫期是多少天？",
+      "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+      "answerable": true,
+      "answer": "根据条款，犹豫期为自合同生效之日零时起15日（含第15日）[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 493.6,
+      "llm_ms": 420.9,
+      "total_latency_ms": 914.4
+    },
+    {
+      "id": "Q014",
+      "type": "single_clause",
+      "question": "初次投保时被保险人的年龄范围是多少？",
+      "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+      "answerable": true,
+      "answer": "初次投保时，被保险人年龄范围为出生满30天至70周岁（含70周岁）[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001",
+        "ref-002"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 505.2,
+      "llm_ms": 525.8,
+      "total_latency_ms": 1030.9
+    },
+    {
+      "id": "Q015",
+      "type": "single_clause",
+      "question": "可选责任一般是哪一项，可以单独投保吗？",
+      "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+      "answerable": true,
+      "answer": "该产品的可选责任是“一般门急诊医疗及外购药械费用医疗保险金”[ref-001]。\n\n可以单独投保吗？不可以单独投保——投保人可只投保必选责任，也可在投保必选责任的同时选择投保可选责任，但不能单独投保可选责任[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001",
+        "ref-002",
+        "ref-003",
+        "ref-004"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 4,
+      "retrieval_ms": 492.8,
+      "llm_ms": 611.7,
+      "total_latency_ms": 1104.5
+    },
+    {
+      "id": "Q016",
+      "type": "single_clause",
+      "question": "重大疾病住院护工费用保险金的累计给付天数上限是多少？",
+      "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+      "answerable": true,
+      "answer": "重大疾病住院护工费用保险金的累计给付天数上限为30日（含第30日）[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 4,
+      "retrieval_ms": 398.9,
+      "llm_ms": 282.4,
+      "total_latency_ms": 681.3
+    },
+    {
+      "id": "Q017",
+      "type": "cross_clause",
+      "question": "如果异地转诊住院，交通和住宿费每天能赔多少？",
+      "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+      "answerable": true,
+      "answer": "根据条款，**交通费没有“每天赔多少”的日限额**：重大疾病异地转诊公共交通费用按必需且合理的客运公共交通费用赔付，飞机最高经济舱（含超级经济舱）、火车（含动车、高铁）以软卧或一等座为限[ref-001]。\n\n**住宿费有单日限额，但具体金额条款中未载明**：每日给付以合同约定的单日重大疾病异地转诊住宿费用给付限额为限，该限额由投保人和保险人在投保时约定并在合同中载明[ref-001]。因此无法确认具体每天赔多少，需查看您的保单载明金额。\n\n补充：住宿费累计给付天数以180日为限[ref-001]；两类费用均需扣除其他途径补偿及约定单次免赔额后按约定比例赔付[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001",
+        "ref-002"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 0.6666666666666666,
+      "keyword_full_hit": false,
+      "refused": null,
+      "retrieved_parent_count": 3,
+      "retrieval_ms": 572.9,
+      "llm_ms": 1012.4,
+      "total_latency_ms": 1585.3
+    },
+    {
+      "id": "Q018",
+      "type": "no_answer",
+      "question": "这款产品去年的理赔率是多少？",
+      "clause_name": "众安尊享e生百万医疗险2026版条款.pdf",
+      "answerable": false,
+      "answer": "条款中未提及该产品的理赔率数据，无法确认。",
+      "cited_refs": [],
+      "invalid_cited_refs": [],
+      "gold_refs": [],
+      "citation_precision": null,
+      "citation_hit": null,
+      "keyword_coverage": null,
+      "keyword_full_hit": null,
+      "refused": true,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 542.4,
+      "llm_ms": 321.7,
+      "total_latency_ms": 864.1
+    },
+    {
+      "id": "Q019",
+      "type": "single_clause",
+      "question": "这款保险的等待期是多久？",
+      "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+      "answerable": true,
+      "answer": "这款保险的等待期为自合同生效（或最后复效）之日起180日（含第180日）[ref-001]。被保险人因意外伤害导致保险事故的无等待期[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 3,
+      "retrieval_ms": 567.8,
+      "llm_ms": 341.2,
+      "total_latency_ms": 909.0
+    },
+    {
+      "id": "Q020",
+      "type": "single_clause",
+      "question": "中度疾病保险金按基本保险金额的多少给付？",
+      "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+      "answerable": true,
+      "answer": "中度疾病保险金按基本保险金额的60%给付[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 2,
+      "retrieval_ms": 457.1,
+      "llm_ms": 364.8,
+      "total_latency_ms": 821.9
+    },
+    {
+      "id": "Q021",
+      "type": "single_clause",
+      "question": "签收合同后多少天内可以无息退保？",
+      "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+      "answerable": true,
+      "answer": "自您签收本合同之日起15日内为犹豫期，在此期间提出解除合同，将无息退还保险费[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 4,
+      "retrieval_ms": 448.0,
+      "llm_ms": 262.6,
+      "total_latency_ms": 710.5
+    },
+    {
+      "id": "Q022",
+      "type": "single_clause",
+      "question": "未按时交续期保费的宽限期是多少天？",
+      "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+      "answerable": true,
+      "answer": "宽限期为60日，自保险费约定交纳日的次日零时起算。宽限期内发生保险事故，保险公司仍承担保险责任，但给付保险金时会扣除欠交的保险费；宽限期内未交纳保险费，合同自宽限期满日24时起效力中止（本合同另有约定的除外）[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 822.7,
+      "llm_ms": 480.9,
+      "total_latency_ms": 1303.6
+    },
+    {
+      "id": "Q023",
+      "type": "cross_clause",
+      "question": "如果同时在等待期后确诊轻度和中度疾病，每年最多能赔多少次？",
+      "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+      "answerable": true,
+      "answer": "条款中没有“每年”赔付次数的限制。中度疾病和轻度疾病保险金是按累计次数限制的：每种中度疾病限给付一次[ref-001]，每种轻度疾病限给付一次[ref-001]，且不同中度疾病和轻度疾病累计给付以六次为限，累计达六次时中度疾病和轻度疾病保险金责任终止[ref-001]。因此无法确认“每年最多赔付次数”[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 2,
+      "retrieval_ms": 550.5,
+      "llm_ms": 624.0,
+      "total_latency_ms": 1174.5
+    },
+    {
+      "id": "Q024",
+      "type": "no_answer",
+      "question": "这款产品去年理赔率是多少？",
+      "clause_name": "信美相互星辰守护B款少儿重疾险条款.pdf",
+      "answerable": false,
+      "answer": "条款中未提及该产品的理赔率数据，无法确认去年理赔率是多少。",
+      "cited_refs": [],
+      "invalid_cited_refs": [],
+      "gold_refs": [],
+      "citation_precision": null,
+      "citation_hit": null,
+      "keyword_coverage": null,
+      "keyword_full_hit": null,
+      "refused": true,
+      "retrieved_parent_count": 4,
+      "retrieval_ms": 465.6,
+      "llm_ms": 328.8,
+      "total_latency_ms": 794.4
+    },
+    {
+      "id": "Q025",
+      "type": "single_clause",
+      "question": "这款保险的犹豫期有多少天？",
+      "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+      "answerable": true,
+      "answer": "这款保险的犹豫期为15日，自投保人签收合同或收到电子保单之日起（二者较早之日）计算[ref-001]。犹豫期内可提出解除合同，本公司无息退还保险费[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 545.3,
+      "llm_ms": 391.4,
+      "total_latency_ms": 936.7
+    },
+    {
+      "id": "Q026",
+      "type": "single_clause",
+      "question": "等待期有多长时间，期间确诊重疾怎么处理？",
+      "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+      "answerable": true,
+      "answer": "等待期为180日，自合同生效日或效力中止后最后复效日（以较迟者为准）起算[ref-001]。\n\n等待期内因非意外原因确诊重大疾病的，本公司不承担保险责任，但无息退还已交保险费，同时合同终止[ref-001]。\n\n补充：因意外原因导致保险事故的，无等待期[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 0.6666666666666666,
+      "keyword_full_hit": false,
+      "refused": null,
+      "retrieved_parent_count": 3,
+      "retrieval_ms": 627.3,
+      "llm_ms": 756.7,
+      "total_latency_ms": 1384.0
+    },
+    {
+      "id": "Q027",
+      "type": "single_clause",
+      "question": "意外导致首次重大疾病能赔基本保额的多少比例？",
+      "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+      "answerable": true,
+      "answer": "因意外原因确诊初次发生合同所列重大疾病的，按基本保险金额的135%给付首次重大疾病保险金[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 2,
+      "retrieval_ms": 450.3,
+      "llm_ms": 556.5,
+      "total_latency_ms": 1006.8
+    },
+    {
+      "id": "Q028",
+      "type": "single_clause",
+      "question": "分期交费的话宽限期是多少天，期间出险怎么赔？",
+      "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+      "answerable": true,
+      "answer": "分期交费的宽限期为60日，自保险费约定交纳日的次日零时起算[ref-001]。宽限期内发生保险事故的，本公司仍承担保险责任，但给付保险金时会扣减欠交的保险费[ref-001]。若宽限期结束后仍未交费，合同自宽限期满次日零时起中止，不再承担保险责任[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 0.6666666666666666,
+      "keyword_full_hit": false,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 524.5,
+      "llm_ms": 767.5,
+      "total_latency_ms": 1292.0
+    },
+    {
+      "id": "Q029",
+      "type": "cross_clause",
+      "question": "等待期内确诊中度疾病后，对疾病豁免保险费有什么影响？",
+      "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+      "answerable": true,
+      "answer": "等待期内因非意外原因确诊中度疾病的，本公司不承担且不再承担该种中度疾病的疾病豁免保险费责任，本合同继续有效[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001",
+        "ref-002"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 3,
+      "retrieval_ms": 442.1,
+      "llm_ms": 548.0,
+      "total_latency_ms": 990.1
+    },
+    {
+      "id": "Q030",
+      "type": "no_answer",
+      "question": "这款产品去年的实际理赔率是多少？",
+      "clause_name": "复星联合优选K重疾险(达尔文12号)条款.pdf",
+      "answerable": false,
+      "answer": "条款中未提及该产品的理赔率数据，无法确认去年的实际理赔率[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [],
+      "citation_precision": null,
+      "citation_hit": null,
+      "keyword_coverage": null,
+      "keyword_full_hit": null,
+      "refused": true,
+      "retrieved_parent_count": 3,
+      "retrieval_ms": 528.8,
+      "llm_ms": 448.5,
+      "total_latency_ms": 977.3
+    },
+    {
+      "id": "Q031",
+      "type": "single_clause",
+      "question": "自签收合同后我有多长时间可以无息退保？",
+      "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+      "answerable": true,
+      "answer": "自投保人签收合同或收到电子保险单之日起（二者较早之日），有15日的犹豫期，在此期间提出解除合同，公司将无息退还保险费[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 406.3,
+      "llm_ms": 578.5,
+      "total_latency_ms": 984.8
+    },
+    {
+      "id": "Q032",
+      "type": "single_clause",
+      "question": "这份保单的保证续保期间是多少年？",
+      "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+      "answerable": true,
+      "answer": "保证续保期间为20年，自首次投保的生效日零时起算[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 4,
+      "retrieval_ms": 389.1,
+      "llm_ms": 348.3,
+      "total_latency_ms": 737.3
+    },
+    {
+      "id": "Q033",
+      "type": "single_clause",
+      "question": "如果等待期内确诊重大疾病会怎么处理？",
+      "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+      "answerable": true,
+      "answer": "如果在等待期内确诊重大疾病，保险公司不承担保险责任，本合同和保证续保期间均终止，保险公司将向投保人无息退还本合同已交的全部保险费[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 435.4,
+      "llm_ms": 427.1,
+      "total_latency_ms": 862.5
+    },
+    {
+      "id": "Q034",
+      "type": "single_clause",
+      "question": "我没用医保结算的话，一般住院医疗赔付比例是多少？",
+      "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+      "answerable": true,
+      "answer": "若您投保时选择了以有公费医疗或基本医疗保险身份投保，但就诊时未按公费医疗、基本医疗保险或城乡居民大病保险规定取得医疗费用补偿，一般住院医疗保险金的赔付比例为60%[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 3,
+      "retrieval_ms": 400.6,
+      "llm_ms": 514.3,
+      "total_latency_ms": 914.9
+    },
+    {
+      "id": "Q035",
+      "type": "cross_clause",
+      "question": "投保时选了1万元免赔额，连续几年没理赔的话免赔额最多能降多少？",
+      "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+      "answerable": true,
+      "answer": "连续多年无理赔的情况下，免赔额下调额度最高为5000元[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 0.5,
+      "keyword_full_hit": false,
+      "refused": null,
+      "retrieved_parent_count": 2,
+      "retrieval_ms": 399.5,
+      "llm_ms": 240.8,
+      "total_latency_ms": 640.3
+    },
+    {
+      "id": "Q036",
+      "type": "no_answer",
+      "question": "这款产品去年的实际理赔率是多少？",
+      "clause_name": "复星联合优选二号长期住院医疗险(星相守2号)条款.pdf",
+      "answerable": false,
+      "answer": "条款中未提及去年的实际理赔率，无法确认。条款仅约定本产品为费率可调产品，会每年回顾既往赔付率，并在满足条件（如上一年度赔付率≥85%等）时可能调整费率[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [],
+      "citation_precision": null,
+      "citation_hit": null,
+      "keyword_coverage": null,
+      "keyword_full_hit": null,
+      "refused": true,
+      "retrieved_parent_count": 3,
+      "retrieval_ms": 533.2,
+      "llm_ms": 469.3,
+      "total_latency_ms": 1002.6
+    },
+    {
+      "id": "Q037",
+      "type": "single_clause",
+      "question": "犹豫期内解除合同需要提供哪些材料？",
+      "clause_name": "复星联合医联有盟重疾险条款.pdf",
+      "answerable": true,
+      "answer": "犹豫期内解除合同，投保人须填写解除合同申请书，并提供保险合同和有效身份证件[ref-001]。自本公司收到解除合同申请书之日起，合同即被解除[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 469.1,
+      "llm_ms": 630.1,
+      "total_latency_ms": 1099.2
+    },
+    {
+      "id": "Q038",
+      "type": "single_clause",
+      "question": "这款产品的等待期是多久？",
+      "clause_name": "复星联合医联有盟重疾险条款.pdf",
+      "answerable": true,
+      "answer": "这款产品的等待期为90天，自合同生效日或合同效力中止后的最后复效日（以较迟者为准）起算[ref-001]。因意外原因导致发生合同约定的保险事故的，无等待期[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 0.0,
+      "keyword_full_hit": false,
+      "refused": null,
+      "retrieved_parent_count": 4,
+      "retrieval_ms": 772.7,
+      "llm_ms": 417.6,
+      "total_latency_ms": 1190.3
+    },
+    {
+      "id": "Q039",
+      "type": "single_clause",
+      "question": "轻度疾病保险金最多能给付几次？",
+      "clause_name": "复星联合医联有盟重疾险条款.pdf",
+      "answerable": true,
+      "answer": "轻度疾病保险金累计给付次数以四次为限，当累计给付次数达到四次时，轻度疾病保险金责任终止[ref-001]。每种轻度疾病限给付一次，给付后该种轻度疾病保险金责任终止[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 3,
+      "retrieval_ms": 561.6,
+      "llm_ms": 445.0,
+      "total_latency_ms": 1006.6
+    },
+    {
+      "id": "Q040",
+      "type": "single_clause",
+      "question": "宽限期内发生保险事故，公司怎么处理？",
+      "clause_name": "复星联合医联有盟重疾险条款.pdf",
+      "answerable": true,
+      "answer": "宽限期内发生保险事故的，公司仍会承担保险责任，但在给付保险金时会扣减欠交的保险费[ref-001]。宽限期为自保险费约定交纳日的次日零时起60日[ref-001]。若宽限期结束后仍未支付保险费，合同自宽限期满次日零时起效力中止[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 0.5,
+      "keyword_full_hit": false,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 354.2,
+      "llm_ms": 451.9,
+      "total_latency_ms": 806.1
+    },
+    {
+      "id": "Q041",
+      "type": "cross_clause",
+      "question": "投保这份合同后，重疾和轻症分别能赔多少次？",
+      "clause_name": "复星联合医联有盟重疾险条款.pdf",
+      "answerable": true,
+      "answer": "根据条款：\n\n- **重大疾病**：仅赔付一次。确诊初次发生重大疾病后，按基本保险金额乘以当年度健康管理系数给付重大疾病保险金，给付后重大疾病保险金责任终止[ref-003]；且本公司仅给付重大疾病保险金、身故或全残保险金其中一项[ref-002]。\n- **轻度疾病**（可选责任）：每种轻度疾病限给付一次，累计给付次数以**四次**为限，达到四次时责任终止[ref-001]。\n\n（注：若投保时选择了可选责任，重大疾病保险金给付后不再承担轻度疾病保险金责任[ref-003]。）",
+      "cited_refs": [
+        "ref-003",
+        "ref-002",
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001",
+        "ref-003"
+      ],
+      "citation_precision": 0.6666666666666666,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 3,
+      "retrieval_ms": 541.2,
+      "llm_ms": 698.4,
+      "total_latency_ms": 1239.6
+    },
+    {
+      "id": "Q042",
+      "type": "no_answer",
+      "question": "这款产品去年的实际理赔率是多少？",
+      "clause_name": "复星联合医联有盟重疾险条款.pdf",
+      "answerable": false,
+      "answer": "条款中未提及该产品去年的实际理赔率，无法确认。",
+      "cited_refs": [],
+      "invalid_cited_refs": [],
+      "gold_refs": [],
+      "citation_precision": null,
+      "citation_hit": null,
+      "keyword_coverage": null,
+      "keyword_full_hit": null,
+      "refused": true,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 633.2,
+      "llm_ms": 353.8,
+      "total_latency_ms": 987.0
+    },
+    {
+      "id": "Q043",
+      "type": "single_clause",
+      "question": "投保人要求解除合同后，保险公司多久退还现金价值？",
+      "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+      "answerable": true,
+      "answer": "根据条款，投保人要求解除合同并提交完整证明文件和资料后，保险公司应自收到之日起30日内退还保险单的现金价值[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 393.4,
+      "llm_ms": 416.7,
+      "total_latency_ms": 810.1
+    },
+    {
+      "id": "Q044",
+      "type": "single_clause",
+      "question": "被保险人发生职业变更后，多少天内要书面通知保险公司？",
+      "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+      "answerable": true,
+      "answer": "被保险人变更职业时，投保人或被保险人应于15日内以书面形式通知保险人[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 392.8,
+      "llm_ms": 501.6,
+      "total_latency_ms": 894.5
+    },
+    {
+      "id": "Q045",
+      "type": "single_clause",
+      "question": "身故保险金受益人没有指定份额时，各受益人怎么分？",
+      "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+      "answerable": true,
+      "answer": "未确定受益份额的，各身故保险金受益人按照相等份额享有受益权[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 525.5,
+      "llm_ms": 840.2,
+      "total_latency_ms": 1365.8
+    },
+    {
+      "id": "Q046",
+      "type": "single_clause",
+      "question": "意外伤害导致第一级伤残，保险金给付比例是多少？",
+      "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+      "answerable": true,
+      "answer": "伤残程度第一级对应的保险金给付比例为100%[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001",
+        "ref-002",
+        "ref-004"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 4,
+      "retrieval_ms": 371.7,
+      "llm_ms": 642.1,
+      "total_latency_ms": 1013.8
+    },
+    {
+      "id": "Q047",
+      "type": "cross_clause",
+      "question": "被保险人职业变更为拒保职业后，合同如何处理且此前职业变更要不要通知？",
+      "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+      "answerable": true,
+      "answer": "**职业变更的通知义务：** 被保险人变更职业时，投保人或被保险人应于15日内以书面形式通知保险人[ref-001]。\n\n**变更为拒保职业后的处理：** 被保险人所变更的职业若在保险人职业分类的拒保范围内，自保险人接到通知之日起，本合同终止，保险人将退还保险单的现金价值[ref-001]。\n\n**未及时通知的后果：** 被保险人职业变更后处于拒保范围内的，保险人不承担给付保险金责任[ref-001]。\n\n因此，变更职业需要通知；变更为拒保职业的，合同自保险人接到通知之日起终止并退还现金价值，若未通知，保险人对该期间的保险事故不承担给付责任。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 393.9,
+      "llm_ms": 818.9,
+      "total_latency_ms": 1212.7
+    },
+    {
+      "id": "Q048",
+      "type": "no_answer",
+      "question": "这款意外险去年的理赔率是多少？",
+      "clause_name": "太平洋小蜜蜂6号综合意外险条款.pdf",
+      "answerable": false,
+      "answer": "条款中未提及该产品的理赔率数据，无法确认去年的理赔率。",
+      "cited_refs": [],
+      "invalid_cited_refs": [],
+      "gold_refs": [],
+      "citation_precision": null,
+      "citation_hit": null,
+      "keyword_coverage": null,
+      "keyword_full_hit": null,
+      "refused": true,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 519.1,
+      "llm_ms": 356.7,
+      "total_latency_ms": 875.8
+    },
+    {
+      "id": "Q049",
+      "type": "single_clause",
+      "question": "签收合同后犹豫期是多少天，退保要扣多少钱？",
+      "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+      "answerable": true,
+      "answer": "犹豫期为15日，自您签收本合同之日起计算[ref-001]。\n\n犹豫期内解除合同：我们会扣除不超过10元的工本费后，退还您所支付的全部保险费[ref-001]。\n\n犹豫期后退保：我们自收到解除合同通知书之日起30日内退还本合同的现金价值，您可能会遭受一定损失[ref-003]。具体扣减金额（现金价值数额）条款中未给出，无法确认。",
+      "cited_refs": [
+        "ref-001",
+        "ref-003"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 0.5,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 467.8,
+      "llm_ms": 586.7,
+      "total_latency_ms": 1054.4
+    },
+    {
+      "id": "Q050",
+      "type": "single_clause",
+      "question": "有效保险金额每年按什么额度增加？",
+      "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+      "answerable": true,
+      "answer": "每满1个保单年度，有效保险金额按前一个保单年度有效保险金额的1.75%增加一次[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 4,
+      "retrieval_ms": 466.2,
+      "llm_ms": 411.3,
+      "total_latency_ms": 877.5
+    },
+    {
+      "id": "Q051",
+      "type": "single_clause",
+      "question": "分期交费到期没交，宽限期是多久？",
+      "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+      "answerable": true,
+      "answer": "分期支付保险费的，若您到期未支付保险费，自保险费约定支付日次日零时起60日为宽限期[ref-001]。宽限期内发生保险事故，保险公司仍承担保险责任，但给付保险金时会扣减欠交的保险费[ref-001]。宽限期结束仍未支付且未选择自动垫交的，合同自宽限期满次日零时起效力中止[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 699.6,
+      "llm_ms": 599.3,
+      "total_latency_ms": 1298.9
+    },
+    {
+      "id": "Q052",
+      "type": "single_clause",
+      "question": "保单贷款最多能贷现金价值的多少，期限多长？",
+      "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+      "answerable": true,
+      "answer": "贷款金额不得超过现金价值扣除各项欠款后余额的80%[ref-001]，每次贷款期限最长不超过6个月[ref-001]。贷款需在犹豫期后办理，且以身故为保险金给付条件的保单申请贷款须取得被保险人书面同意[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 505.7,
+      "llm_ms": 421.7,
+      "total_latency_ms": 927.4
+    },
+    {
+      "id": "Q053",
+      "type": "cross_clause",
+      "question": "分红怎么领取？选了购买交清保额后身故怎么赔？",
+      "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+      "answerable": true,
+      "answer": "**关于分红领取方式**\n\n投保时可选择两种红利领取方式[ref-001]：\n1. **累积生息**：红利留存公司，按每年公布的红利累积利率以年复利累积生息，于您申请时或合同终止时给付[ref-001]。\n2. **购买交清保额**：以红利作为一次交清的净保险费购买基本保险金额（即交清增额基本保险金额），自该保单周年日起生效并参加分红[ref-001]。\n\n若投保时未选择，则以累积生息方式办理；合同期间内可申请变更领取方式（需审核同意），同一保单年度内仅限变更一次，且不影响变更前已分配的红利[ref-001]。\n\n**关于选择购买交清保额后的身故赔付**\n\n除按“2.5 保险责任”给付身故保险金外，还按以下约定给付累积交清增额基本保险金额对应的身故保险金[ref-001]：\n- 被保险人未满18周岁：按累积交清增额基本保险金额对应的现金价值给付，合同终止[ref-001]。\n- 年满18周岁且处于交费期间届满后的首个合同生效日对应日（不含）之前：按上述现金价值给付，合同终止[ref-001]。\n- 年满18周岁且处于交费期间届满后的首个合同生效日对应日（含）之后：按以下两项中较大者给付，合同终止[ref-001]：\n  ① 累积交清增额基本保险金额对应的现金价值；\n  ② 累积交清增额基本保险金额 × 对应系数（首个保单年度为1；第二个及以后各保单年度为 (1+1.75%)^(n-1)，n为身故时的保单年度数）[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001",
+        "ref-002"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 3,
+      "retrieval_ms": 456.3,
+      "llm_ms": 1376.4,
+      "total_latency_ms": 1832.6
+    },
+    {
+      "id": "Q054",
+      "type": "no_answer",
+      "question": "这款产品去年的实际分红收益率是多少？",
+      "clause_name": "太平洋福有余2025终身寿险分红型条款.pdf",
+      "answerable": false,
+      "answer": "条款中未提及去年的实际分红收益率，无法确认。保单红利是不确定的，每年根据分红保险业务的实际经营状况确定[ref-001]；分红利益不保证且无法事先确定，只能根据每年分红的实际状况确定[ref-002]。具体分红情况可通过每个保单年度的红利通知书了解[ref-001]。",
+      "cited_refs": [
+        "ref-001",
+        "ref-002"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [],
+      "citation_precision": null,
+      "citation_hit": null,
+      "keyword_coverage": null,
+      "keyword_full_hit": null,
+      "refused": true,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 507.1,
+      "llm_ms": 623.5,
+      "total_latency_ms": 1130.6
+    },
+    {
+      "id": "Q055",
+      "type": "single_clause",
+      "question": "这款产品的犹豫期是几天？退保会扣多少费用？",
+      "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+      "answerable": true,
+      "answer": "犹豫期为15日，自签收合同之日起计算[ref-001]。\n\n- 犹豫期内解除合同：扣除不超过10元的工本费后退还全部保险费[ref-001]。\n- 犹豫期后解除合同：退还合同现金价值，可能遭受一定损失[ref-003]。具体扣费金额条款中未提及，无法确认。",
+      "cited_refs": [
+        "ref-001",
+        "ref-003"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 0.5,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 633.5,
+      "llm_ms": 461.6,
+      "total_latency_ms": 1095.1
+    },
+    {
+      "id": "Q056",
+      "type": "single_clause",
+      "question": "被保险人投保年龄范围是多少？出生多少天才可以投保？",
+      "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+      "answerable": true,
+      "answer": "被保险人投保年龄范围为0周岁至70周岁，其中0周岁须出生满30日，且须符合投保当时公司的规定[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 601.8,
+      "llm_ms": 676.5,
+      "total_latency_ms": 1278.3
+    },
+    {
+      "id": "Q057",
+      "type": "single_clause",
+      "question": "分期交费到期没交保费，宽限期是多少天？期间出险赔不赔？",
+      "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+      "answerable": true,
+      "answer": "分期交费到期未交保费的，自保险费约定支付日次日零时起60日为宽限期[ref-001]。宽限期内发生的保险事故，保险公司仍承担保险责任，但给付保险金时会扣减您欠交的保险费[ref-001]。若宽限期结束时仍未支付保险费，合同自宽限期满的次日零时起效力中止[ref-001]，效力中止期间不承担保险责任[ref-002]。",
+      "cited_refs": [
+        "ref-001",
+        "ref-002"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 0.5,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 559.1,
+      "llm_ms": 805.3,
+      "total_latency_ms": 1364.4
+    },
+    {
+      "id": "Q058",
+      "type": "single_clause",
+      "question": "申请保单贷款，贷款金额最高能到现金价值的多少？期限多长？",
+      "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+      "answerable": true,
+      "answer": "贷款金额不得超过申请贷款时本合同现金价值的80%扣除各项欠款后的余额[ref-001]；每次贷款期限最长不超过6个月[ref-001]。",
+      "cited_refs": [
+        "ref-001"
+      ],
+      "invalid_cited_refs": [],
+      "gold_refs": [
+        "ref-001"
+      ],
+      "citation_precision": 1.0,
+      "citation_hit": true,
+      "keyword_coverage": 1.0,
+      "keyword_full_hit": true,
+      "refused": null,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 507.1,
+      "llm_ms": 1263.3,
+      "total_latency_ms": 1770.4
+    },
+    {
+      "id": "Q059",
+      "type": "no_answer",
+      "question": "这款产品近三年的实际分红收益率大概是多少？",
+      "clause_name": "新华人寿E增福优享版终身寿险互联网条款.pdf",
+      "answerable": false,
+      "answer": "条款中未提及该产品近三年的实际分红收益率，无法确认。",
+      "cited_refs": [],
+      "invalid_cited_refs": [],
+      "gold_refs": [],
+      "citation_precision": null,
+      "citation_hit": null,
+      "keyword_coverage": null,
+      "keyword_full_hit": null,
+      "refused": true,
+      "retrieved_parent_count": 5,
+      "retrieval_ms": 576.9,
+      "llm_ms": 350.2,
+      "total_latency_ms": 927.1
+    }
+  ]
+}
